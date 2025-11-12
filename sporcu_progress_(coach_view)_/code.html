@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sporcu Progress (Coach View)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#fa6c38",
+                        "background-light": "#f8f6f5",
+                        "background-dark": "#181311",
+                        "surface-dark": "#23150f",
+                        "text-primary-dark": "#ffffff",
+                        "text-secondary-dark": "#bba39b",
+                        "border-dark": "#3a2c27",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "1.5rem",
+                        "xl": "2rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="text-text-primary-dark flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Jane Doe</h2>
+<div class="flex size-12 shrink-0 items-center justify-center">
+<!-- Placeholder for another icon like more_vert if needed -->
+</div>
+</div>
+<!-- Profile Header -->
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col gap-4 @[520px]:flex-row @[520px]:justify-between @[520px]:items-center">
+<div class="flex gap-4 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-24 w-24" data-alt="Profile picture of Jane Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAQBUNtLsXdeZfdndBoLWLsTjS8xELMXRIhPYq4YlVD_iCBjgY_u5qTmQtcYuJxSvtQpw85gV94MKb0D7ebxTDFtPXOgRIv0qAwnGM4kbgRw82OIQp5QD6OBoCO98SsOagw7EoyRILeCPeL7iDifI2IyaGHOlh7qVG2l_RlPbc280kaSTPasieQtoxHZwTKB8Waj3eSywzKkWCxlk3ArLRvUrTDpzApcjNiiml5lBySB20qYXCuPoX7xjW_O3RlrdNuGCjmKSBD1Vw");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-text-primary-dark text-[22px] font-bold leading-tight tracking-[-0.015em]">Jane Doe</p>
+<p class="text-text-secondary-dark text-base font-normal leading-normal">Age: 28, H: 175cm, Sport: Bodybuilding</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Button Group -->
+<div class="flex justify-stretch">
+<div class="flex flex-1 gap-3 flex-wrap px-4 py-3 justify-between">
+<button class="flex min-w-[84px] max-w-[480px] flex-1 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full h-10 px-4 bg-border-dark text-text-primary-dark text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="material-symbols-outlined">straighten</span>
+<span class="truncate">Ölçü İste</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] flex-1 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full h-10 px-4 bg-border-dark text-text-primary-dark text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="material-symbols-outlined">fitness_center</span>
+<span class="truncate">Antrenman Ata</span>
+</button>
+</div>
+</div>
+<!-- Single Button -->
+<div class="flex px-4 py-3">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full h-12 px-5 flex-1 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="truncate">Diyet Ata</span>
+</button>
+</div>
+<!-- Tabs -->
+<div class="pb-3 pt-2">
+<div class="flex border-b border-[#55413a] px-4 gap-8">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-text-primary-dark pb-[13px] pt-4" href="#">
+<p class="text-primary text-sm font-bold leading-normal tracking-[0.015em]">Progress</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-text-secondary-dark pb-[13px] pt-4" href="#">
+<p class="text-text-secondary-dark text-sm font-bold leading-normal tracking-[0.015em]">Workout History</p>
+</a>
+</div>
+</div>
+<!-- Progress Chart Section -->
+<div class="px-4 py-4 space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-bold text-text-primary-dark">Progress Overview</h3>
+<button class="flex items-center gap-2 text-text-secondary-dark text-sm font-bold">
+<span>Compare</span>
+<span class="material-symbols-outlined">compare_arrows</span>
+</button>
+</div>
+<div class="bg-surface-dark rounded-lg p-4">
+<img class="w-full h-auto rounded" data-alt="A line chart showing user progress over time with vibrant orange lines on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzT9-AvPlASw7n0a_L0XCx3gZ0Ozux0lf8FOEXpVJxKED6LkQka03gWehkQiEcWA7QdXUQDCRulKAO7hUtP4QtXKKUsaUxkbOm9Rw_Ehw5ybjKBnPbluTSeocyN_3okxbLyBUNnVznvcWNqJRCXRdghwaczSwA4DGjAtM8QE8CaJU-hokyBgECcxvm_Pq1-Tgl1Iqmm4wAjB5ZHu5ASlX0xCCrc41PYD_eYE7l36f3pFWz76esTdEu8heE5ktjmZEX7VMSUGKJ1F8"/>
+</div>
+</div>
+<!-- Competition Prep Section -->
+<div class="px-4 py-4 space-y-4">
+<div class="bg-surface-dark rounded-lg p-4">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold text-text-primary-dark">Yarışma Hazırlığı</h3>
+<div class="relative inline-block w-10 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer checked:right-0 checked:bg-primary" id="toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-border-dark cursor-pointer" for="toggle"></label>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<label class="text-text-secondary-dark">Competition Date</label>
+<div class="flex items-center gap-2 bg-border-dark p-2 rounded-lg">
+<span class="text-text-primary-dark font-semibold">24/08/2024</span>
+<span class="material-symbols-outlined text-text-secondary-dark">calendar_today</span>
+</div>
+</div>
+<button class="w-full flex items-center justify-center gap-2 text-text-primary-dark bg-border-dark rounded-full h-10 font-bold text-sm">
+<span>Peak Week Planner</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<div class="border-t border-border-dark my-4"></div>
+<h4 class="font-bold text-text-primary-dark">Daily Check-in</h4>
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-background-dark p-3 rounded-lg">
+<label class="text-xs text-text-secondary-dark block">Ağırlık (kg)</label>
+<p class="text-lg font-bold text-text-primary-dark">75.2</p>
+</div>
+<div class="bg-background-dark p-3 rounded-lg">
+<label class="text-xs text-text-secondary-dark block">Su tüketimi (L)</label>
+<p class="text-lg font-bold text-text-primary-dark">4.5</p>
+</div>
+<div class="bg-background-dark p-3 rounded-lg">
+<label class="text-xs text-text-secondary-dark block">Karbonhidrat (g)</label>
+<p class="text-lg font-bold text-text-primary-dark">150</p>
+</div>
+<div class="bg-background-dark p-3 rounded-lg">
+<label class="text-xs text-text-secondary-dark block">Uyku saati (h)</label>
+<p class="text-lg font-bold text-text-primary-dark">7.5</p>
+</div>
+</div>
+<button class="w-full flex items-center justify-center gap-2 text-primary border-2 border-primary rounded-full h-10 font-bold text-sm mt-3">
+<span class="material-symbols-outlined">photo_camera</span>
+<span>View Today's Photo</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Progress Timeline -->
+<div class="px-4 py-4 space-y-4">
+<h3 class="text-lg font-bold text-text-primary-dark">Daily Timeline</h3>
+<div class="flex gap-3 overflow-x-auto pb-3 -mx-4 px-4">
+<div class="flex flex-col items-center justify-center gap-2 p-3 rounded-lg bg-surface-dark flex-shrink-0 w-20">
+<p class="text-sm font-bold text-text-secondary-dark">Mon</p>
+<p class="text-lg font-bold text-text-primary-dark">18</p>
+<div class="w-2 h-2 rounded-full bg-green-500"></div>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 p-3 rounded-lg bg-surface-dark flex-shrink-0 w-20">
+<p class="text-sm font-bold text-text-secondary-dark">Tue</p>
+<p class="text-lg font-bold text-text-primary-dark">19</p>
+<div class="w-2 h-2 rounded-full bg-green-500"></div>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 p-3 rounded-lg bg-primary flex-shrink-0 w-20">
+<p class="text-sm font-bold text-white">Wed</p>
+<p class="text-lg font-bold text-white">20</p>
+<div class="w-2 h-2 rounded-full bg-white"></div>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 p-3 rounded-lg bg-surface-dark flex-shrink-0 w-20">
+<p class="text-sm font-bold text-text-secondary-dark">Thu</p>
+<p class="text-lg font-bold text-text-primary-dark">21</p>
+<div class="w-2 h-2 rounded-full bg-yellow-500"></div>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 p-3 rounded-lg bg-surface-dark flex-shrink-0 w-20">
+<p class="text-sm font-bold text-text-secondary-dark">Fri</p>
+<p class="text-lg font-bold text-text-primary-dark">22</p>
+<div class="w-2 h-2 rounded-full bg-red-500"></div>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 p-3 rounded-lg bg-surface-dark flex-shrink-0 w-20">
+<p class="text-sm font-bold text-text-secondary-dark">Sat</p>
+<p class="text-lg font-bold text-text-primary-dark">23</p>
+<div class="w-2 h-2 rounded-full bg-border-dark"></div>
+</div>
+</div>
+</div>
+<div class="h-10 bg-background-dark"></div>
+</div>
+</body></html>

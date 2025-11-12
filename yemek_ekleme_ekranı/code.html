@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Yemek Ekleme Ekranı</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#fa6c38",
+                        "background-light": "#f8f6f5",
+                        "background-dark": "#23150f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-zinc-900 dark:text-white text-2xl">close</span>
+</div>
+<h1 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Yemek Ekle</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-zinc-900 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">barcode_scanner</span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+<div class="text-zinc-500 dark:text-zinc-400 flex border-none bg-zinc-200 dark:bg-zinc-800 items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-zinc-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-zinc-200 dark:bg-zinc-800 h-full placeholder:text-zinc-500 dark:placeholder:text-zinc-400 px-4 pl-2 text-base font-normal leading-normal" placeholder="Yemek veya besin ara..." value=""/>
+</div>
+</label>
+</div>
+<!-- Section Header: Recently Added -->
+<h2 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Son Eklenenler</h2>
+<!-- Chips: Recently Added -->
+<div class="flex gap-3 px-4 pb-3 overflow-x-auto">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 pl-4 pr-4">
+<p class="text-primary text-sm font-medium leading-normal">Yulaf Ezmesi</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-4 pr-4">
+<p class="text-zinc-900 dark:text-white text-sm font-medium leading-normal">Muz</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-4 pr-4">
+<p class="text-zinc-900 dark:text-white text-sm font-medium leading-normal">Protein Tozu</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-zinc-200 dark:bg-zinc-800 pl-4 pr-4">
+<p class="text-zinc-900 dark:text-white text-sm font-medium leading-normal">Badem</p>
+</div>
+</div>
+<!-- Section Header: Search Results -->
+<h2 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Arama Sonuçları</h2>
+<!-- Search Results List -->
+<div class="flex flex-col gap-3 px-4 pb-6">
+<!-- Result Item 1 (Collapsed) -->
+<div class="flex w-full cursor-pointer flex-col overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-900">
+<div class="flex items-center justify-between p-4">
+<div class="flex flex-col">
+<p class="text-base font-semibold text-zinc-900 dark:text-white">Haşlanmış Tavuk Göğsü</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Kalori: 165 kcal / 100g</p>
+</div>
+<span class="material-symbols-outlined text-zinc-500 dark:text-zinc-400">add_circle</span>
+</div>
+</div>
+<!-- Result Item 2 (Expanded) -->
+<div class="flex w-full flex-col gap-4 overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-900 p-4">
+<!-- Header -->
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<p class="text-base font-semibold text-zinc-900 dark:text-white">Izgara Somon</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Kalori: 208 kcal / 100g</p>
+</div>
+<span class="material-symbols-outlined text-primary">remove_circle</span>
+</div>
+<!-- Portion Selector -->
+<div class="flex items-center justify-between gap-4">
+<p class="text-sm font-medium text-zinc-900 dark:text-white">Porsiyon</p>
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-white">-</button>
+<input class="w-20 rounded-lg border-none bg-zinc-200 dark:bg-zinc-800 text-center text-sm font-semibold text-zinc-900 dark:text-white focus:ring-2 focus:ring-primary" type="text" value="100 g"/>
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-white">+</button>
+</div>
+</div>
+<!-- Macro-Nutrient Display -->
+<div class="grid grid-cols-3 gap-3 text-center">
+<div class="flex flex-col items-center gap-1 rounded-lg bg-zinc-200 dark:bg-zinc-800 p-2">
+<p class="text-xs text-zinc-500 dark:text-zinc-400">Protein</p>
+<p class="text-sm font-bold text-zinc-900 dark:text-white">20g</p>
+</div>
+<div class="flex flex-col items-center gap-1 rounded-lg bg-zinc-200 dark:bg-zinc-800 p-2">
+<p class="text-xs text-zinc-500 dark:text-zinc-400">Karbonhidrat</p>
+<p class="text-sm font-bold text-zinc-900 dark:text-white">0g</p>
+</div>
+<div class="flex flex-col items-center gap-1 rounded-lg bg-zinc-200 dark:bg-zinc-800 p-2">
+<p class="text-xs text-zinc-500 dark:text-zinc-400">Yağ</p>
+<p class="text-sm font-bold text-zinc-900 dark:text-white">13g</p>
+</div>
+</div>
+<!-- Vitamin Details Accordion -->
+<div>
+<button class="flex w-full items-center justify-between py-2">
+<p class="text-sm font-semibold text-zinc-900 dark:text-white">Vitamin Detayları</p>
+<span class="material-symbols-outlined text-zinc-500 dark:text-zinc-400">expand_more</span>
+</button>
+<!-- Collapsed Vitamin content can be added here -->
+</div>
+<!-- Add Button -->
+<button class="flex w-full items-center justify-center rounded-lg bg-primary py-3 text-base font-bold text-white">Ekle</button>
+</div>
+<!-- Result Item 3 (Collapsed) -->
+<div class="flex w-full cursor-pointer flex-col overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-900">
+<div class="flex items-center justify-between p-4">
+<div class="flex flex-col">
+<p class="text-base font-semibold text-zinc-900 dark:text-white">Yeşil Salata</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Kalori: 15 kcal / 100g</p>
+</div>
+<span class="material-symbols-outlined text-zinc-500 dark:text-zinc-400">add_circle</span>
+</div>
+</div>
+<!-- Result Item 4 (Expanded with Vitamin Details) -->
+<div class="flex w-full flex-col gap-4 overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-900 p-4">
+<!-- Header -->
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<p class="text-base font-semibold text-zinc-900 dark:text-white">Yumurta (Haşlanmış)</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Kalori: 78 kcal / 1 adet</p>
+</div>
+<span class="material-symbols-outlined text-primary">remove_circle</span>
+</div>
+<!-- Portion Selector, Macros etc. go here -->
+<!-- Vitamin Details Accordion (Expanded) -->
+<div>
+<button class="flex w-full items-center justify-between py-2">
+<p class="text-sm font-semibold text-zinc-900 dark:text-white">Vitamin Detayları</p>
+<span class="material-symbols-outlined text-primary -rotate-180 transform">expand_more</span>
+</button>
+<div class="mt-2 grid grid-cols-2 gap-3">
+<!-- Vitamin Item -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between text-xs">
+<span class="font-medium text-zinc-900 dark:text-white">Vitamin A</span>
+<span class="text-zinc-500 dark:text-zinc-400">6%</span>
+</div>
+<div class="h-1.5 w-full rounded-full bg-zinc-200 dark:bg-zinc-800">
+<div class="h-1.5 rounded-full bg-primary" style="width: 6%;"></div>
+</div>
+</div>
+<!-- Vitamin Item -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between text-xs">
+<span class="font-medium text-zinc-900 dark:text-white">Kalsiyum</span>
+<span class="text-zinc-500 dark:text-zinc-400">2%</span>
+</div>
+<div class="h-1.5 w-full rounded-full bg-zinc-200 dark:bg-zinc-800">
+<div class="h-1.5 rounded-full bg-primary" style="width: 2%;"></div>
+</div>
+</div>
+<!-- Vitamin Item -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between text-xs">
+<span class="font-medium text-zinc-900 dark:text-white">Vitamin D</span>
+<span class="text-zinc-500 dark:text-zinc-400">15%</span>
+</div>
+<div class="h-1.5 w-full rounded-full bg-zinc-200 dark:bg-zinc-800">
+<div class="h-1.5 rounded-full bg-primary" style="width: 15%;"></div>
+</div>
+</div>
+<!-- Vitamin Item -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between text-xs">
+<span class="font-medium text-zinc-900 dark:text-white">Demir</span>
+<span class="text-zinc-500 dark:text-zinc-400">3%</span>
+</div>
+<div class="h-1.5 w-full rounded-full bg-zinc-200 dark:bg-zinc-800">
+<div class="h-1.5 rounded-full bg-primary" style="width: 3%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Add Button -->
+<button class="mt-4 flex w-full items-center justify-center rounded-lg bg-primary py-3 text-base font-bold text-white">Ekle</button>
+</div>
+</div>
+</div>
+</body></html>

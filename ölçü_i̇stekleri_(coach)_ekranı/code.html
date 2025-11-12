@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ölçü İstekleri</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#fa6c38",
+                        "background-light": "#f8f6f5",
+                        "background-dark": "#23150f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex h-16 shrink-0 items-center justify-between border-b border-white/10 bg-background-light/80 px-4 backdrop-blur-sm dark:bg-background-dark/80">
+<h1 class="text-xl font-bold text-zinc-900 dark:text-white">Ölçü İstekleri</h1>
+<button class="flex size-10 items-center justify-center rounded-full text-zinc-600 hover:bg-zinc-200 dark:text-zinc-400 dark:hover:bg-zinc-800">
+<span class="material-symbols-outlined text-2xl">search</span>
+</button>
+</header>
+<!-- Content Area -->
+<main class="flex-1 overflow-y-auto">
+<!-- Chips Filter -->
+<div class="sticky top-16 z-10 bg-background-light/80 pb-3 pt-4 backdrop-blur-sm dark:bg-background-dark/80">
+<div class="flex gap-3 overflow-x-auto px-4 pb-2 [&amp;::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 whitespace-nowrap rounded-full bg-primary px-4">
+<p class="text-sm font-semibold text-white">Tümü</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 whitespace-nowrap rounded-full bg-zinc-200 px-4 dark:bg-zinc-800">
+<p class="text-sm font-medium text-zinc-800 dark:text-zinc-200">Bekleyen</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 whitespace-nowrap rounded-full bg-zinc-200 px-4 dark:bg-zinc-800">
+<p class="text-sm font-medium text-zinc-800 dark:text-zinc-200">Tamamlanan</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 whitespace-nowrap rounded-full bg-zinc-200 px-4 dark:bg-zinc-800">
+<p class="text-sm font-medium text-zinc-800 dark:text-zinc-200">Süresi Dolan</p>
+</button>
+</div>
+</div>
+<!-- Measurement Requests List -->
+<div class="flex flex-col gap-3 p-4 pt-1">
+<!-- List Item: Pending -->
+<div class="rounded-xl border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900">
+<div class="flex items-center gap-4">
+<img class="size-12 shrink-0 rounded-full object-cover" data-alt="Profile picture of an athlete" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDD3HMVoBheqks5_5MGw0QZuPTY94W60-hLIjk7pALmC6mdGSFgDBnOWZnRhOi_9RsmeB7S6Ni7gtiqfUnZbXRWl84FUagy4rf8LonibEvFMPZEiTxFJPXvVGrRSX-Tn54ebg6LQdG2BDDhisHY9FLPtI1xdhj3VgG-MM2y_-HFFy7C-fRtucdFIUMzKd6MWtJHEufcxrWvVvmuYooLyJ-69l_oyZW5IEqTTTw0ssISWNDkTf72HquMxlaZob2xuEMvPdOsDzjaK1g"/>
+<div class="flex-1">
+<p class="font-semibold text-zinc-900 dark:text-white">Fatma Yılmaz</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Ağırlık &amp; Fotoğraf İstendi</p>
+</div>
+<div class="flex items-center gap-1.5 rounded-full bg-amber-500/10 px-2.5 py-1 text-xs font-medium text-amber-600 dark:bg-amber-500/20 dark:text-amber-400">
+<div class="size-1.5 rounded-full bg-amber-500"></div>
+                        Bekliyor
+                    </div>
+</div>
+<div class="mt-4 flex items-center justify-between border-t border-zinc-200 pt-3 dark:border-zinc-800">
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Son Tarih: 25.10.2024</p>
+<div class="flex items-center gap-2">
+<button class="rounded-lg px-3 py-1.5 text-sm font-semibold text-primary hover:bg-primary/10">İptal Et</button>
+<button class="rounded-lg bg-primary px-3 py-1.5 text-sm font-semibold text-white hover:bg-primary/90">Hatırlat</button>
+</div>
+</div>
+</div>
+<!-- List Item: Completed -->
+<div class="rounded-xl border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900">
+<div class="flex items-center gap-4">
+<img class="size-12 shrink-0 rounded-full object-cover" data-alt="Profile picture of an athlete" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsEp4XPZp22rJ75WQqJHi64tlXxtmJHE4aJxkXux6-lgG6sni1FSNSR1yKnPzFqQqT2VQIh8MBpUt2Awfgw9ne1ozHKMtnxsd9DDfNeX1x0VEMMi0cfnKUWsXWYiiIMdl-RS-aieOp0MawXfwKQjEPUDBye1WR0hS-UV9UDhQY3e8M7zTCVOV-c7BdNQtnZeZiPO4QsnvSAa9X5qNywvGyrnGG6DYZzmA3a5YgPmCqBf_mUgJvuuAC7dHlG6GRQHE9g8As-5_dNCE"/>
+<div class="flex-1">
+<p class="font-semibold text-zinc-900 dark:text-white">Ahmet Çelik</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Bel Ölçümü Talep Edildi</p>
+</div>
+<div class="flex items-center gap-1.5 rounded-full bg-green-500/10 px-2.5 py-1 text-xs font-medium text-green-600 dark:bg-green-500/20 dark:text-green-400">
+<div class="size-1.5 rounded-full bg-green-500"></div>
+                        Tamamlandı
+                    </div>
+</div>
+<div class="mt-4 flex items-center justify-between border-t border-zinc-200 pt-3 dark:border-zinc-800">
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Tamamlandı: 23.10.2024</p>
+<div class="flex items-center gap-2">
+<button class="rounded-lg bg-zinc-200 px-3 py-1.5 text-sm font-semibold text-zinc-800 hover:bg-zinc-300 dark:bg-zinc-800 dark:text-zinc-200 dark:hover:bg-zinc-700">Görüntüle</button>
+</div>
+</div>
+</div>
+<!-- List Item: Expired -->
+<div class="rounded-xl border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900">
+<div class="flex items-center gap-4">
+<img class="size-12 shrink-0 rounded-full object-cover" data-alt="Profile picture of an athlete" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMNpgvkvCQsbCxll2WwFnRZwFymH07mJIiUt52cWmpKjzNxuag8j8TNYnZBsDKTxsw_bgcqgrLCFCP12o2SbB4EDaKPahmH9v9yjwviwErTnfabltsK7zTmflyVJo2VaKkfv4-NkRT4FJJULf--XkRh_cW30YrUnDuzx5L45cYOfyFeNmBCNv5GTwBP1_YYgSf4DdxnT4CRgzPmWthlWcM2HqbxxJauPCm_1xlqmwSTX37wJ6fUOgfh3q_ThV30IXS4bo2J_vGBRk"/>
+<div class="flex-1">
+<p class="font-semibold text-zinc-900 dark:text-white">Mehmet Kaya</p>
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Ağırlık &amp; Fotoğraf İstendi</p>
+</div>
+<div class="flex items-center gap-1.5 rounded-full bg-red-500/10 px-2.5 py-1 text-xs font-medium text-red-600 dark:bg-red-500/20 dark:text-red-400">
+<div class="size-1.5 rounded-full bg-red-500"></div>
+                        Süresi Doldu
+                    </div>
+</div>
+<div class="mt-4 flex items-center justify-between border-t border-zinc-200 pt-3 dark:border-zinc-800">
+<p class="text-sm text-zinc-500 dark:text-zinc-400">Süresi Doldu: 21.10.2024</p>
+<div class="flex items-center gap-2">
+<button class="rounded-lg px-3 py-1.5 text-sm font-semibold text-primary hover:bg-primary/10">Yeniden İste</button>
+</div>
+</div>
+</div>
+<!-- Empty State Example -->
+<div class="flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-zinc-200 py-16 text-center dark:border-zinc-800">
+<div class="flex size-16 items-center justify-center rounded-full bg-zinc-100 dark:bg-zinc-800">
+<span class="material-symbols-outlined text-3xl text-zinc-500 dark:text-zinc-400">list_alt</span>
+</div>
+<h3 class="mt-4 text-lg font-semibold text-zinc-900 dark:text-white">Henüz İstek Yok</h3>
+<p class="mt-1 max-w-xs text-sm text-zinc-500 dark:text-zinc-400">Yeni bir ölçü isteği oluşturarak sporcularınızın gelişimini takip etmeye başlayın.</p>
+<button class="mt-6 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white hover:bg-primary/90">
+                    İlk İsteğini Oluştur
+                </button>
+</div>
+</div>
+</main>
+<!-- Floating Action Button (FAB) -->
+<div class="fixed bottom-6 right-6 z-20">
+<button class="flex size-14 items-center justify-center rounded-full bg-primary text-white shadow-lg transition-transform duration-200 ease-in-out hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+</div>
+</body></html>

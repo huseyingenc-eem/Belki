@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mesajlaşma</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-zinc-800 dark:text-zinc-200" style="font-size: 24px;">arrow_back</span>
+</div>
+<h2 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Mesajlaşma</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-zinc-800 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined" style="font-size: 24px;">edit_square</span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+<div class="text-zinc-500 dark:text-zinc-400 flex border-none bg-zinc-200 dark:bg-zinc-800 items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined" style="font-size: 24px;">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-zinc-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-zinc-200 dark:bg-zinc-800 focus:border-none h-full placeholder:text-zinc-500 dark:placeholder:text-zinc-400 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Sohbetlerde Ara" value=""/>
+</div>
+</label>
+</div>
+<!-- Segmented Buttons -->
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-xl bg-zinc-200 dark:bg-zinc-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-zinc-500 dark:text-zinc-400 text-sm font-medium leading-normal">
+<span class="truncate">Tüm</span>
+<input checked="" class="invisible w-0" name="filters" type="radio" value="Tüm"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-zinc-500 dark:text-zinc-400 text-sm font-medium leading-normal">
+<span class="truncate">Okunmamış</span>
+<input class="invisible w-0" name="filters" type="radio" value="Okunmamış"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-zinc-500 dark:text-zinc-400 text-sm font-medium leading-normal">
+<span class="truncate">Arşiv</span>
+<input class="invisible w-0" name="filters" type="radio" value="Arşiv"/>
+</label>
+</div>
+</div>
+<!-- Chat List -->
+<div class="flex flex-col gap-1 pb-4">
+<!-- List Item 1: Unread -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="Profile picture of Elif Yılmaz" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwFaaI0dkXAUtLInCpZkgdr4Cad10pRHKM5hq-qDyI43y_Dl9ndx5TVEzl67y7A1Lt4mvyLjVD_aBe8CkjIU9WnlubQGXgC-qh_AbwmGjJ6s9tB0n9KqursfrfaMfgqn4jivMgZuFy7sjSqp3PR-2Hx8NlktbrfCtHVwKYxB6-cS2cE9zgB-UWgeBBhK-WmdBmLyF1hIQSOLZZTl6O56az3-5QuzvAnqU819GYFbvX9O7WhPS7dRArLHrJEgsW0wE_tUtWyfAQAac");'></div>
+<div class="absolute bottom-0 right-0 size-4 rounded-full bg-green-500 border-2 border-background-light dark:border-background-dark"></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-zinc-900 dark:text-white text-base font-bold leading-normal truncate">Elif Yılmaz</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal line-clamp-2">Harika! Yarın spor salonunda görüşürüz o zaman.</p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end gap-2 h-full justify-center">
+<p class="text-zinc-400 dark:text-zinc-500 text-xs">10:42</p>
+<div class="flex size-6 items-center justify-center rounded-full bg-primary text-white text-xs font-bold">2</div>
+</div>
+</div>
+<!-- List Item 2: Read -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="Profile picture of Can Öztürk" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA57iqNMmiOuKZmAbNaL8UkFp_yFGvfOZSc7uy8Jdopr3y722yw_7Feh-C1Y2HICaVXcNABs8RrroejzQOxHaJIxC4pSmWfeJsgLAL_St3MZPUqtLR-D29xfFnRC-kljeyFbrCg-JU36NXySnGi9rSzTS-xkJ2cos6mArpUzvNsRH9GQZ8_zfutaphLV3RkII9JSEkXAfIvM8HTRx3PThpZHmMjPKhEtXguQGsp1ByimhpCcd5KarRoejs2PJfAvyDbIRi0fVTmXsw");'></div>
+<div class="absolute bottom-0 right-0 size-4 rounded-full bg-green-500 border-2 border-background-light dark:border-background-dark"></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-zinc-900 dark:text-white text-base font-bold leading-normal truncate">Can Öztürk</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal line-clamp-2">Bugünkü antrenman programını gönderdim, bir göz at istersen.</p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end gap-2 h-full justify-center">
+<p class="text-zinc-400 dark:text-zinc-500 text-xs">Dün</p>
+</div>
+</div>
+<!-- List Item 3: Offline -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="Profile picture of Zeynep Kaya" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuARt5j0hAjLEgiflzbZol2rZhmgJLFHTsm4yd5pk--7fAdZusVoM177udNWi9BLSGR_mGyKwOfzbBr3rujHFis7HnP1YgoaR-re-dmtJ4Hdr_5Q2Mwvzq1bLgi3dYp6G1IpXeeWmBLP3p_klMBKN8noW_eaAzTCHKtD5P9L1OY9LATcUHkH53fU_8o09XeypIZOkkoiatCbaWec-mlZJ-wrLGsjOhdWGm9oQ0PRwdILpp3fwskE7dxdSHiolyqxTaQwe8PRCUJcW9I");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-zinc-900 dark:text-white text-base font-bold leading-normal truncate">Zeynep Kaya</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal line-clamp-2">Evet, yarınki grup dersi için sabırsızlanıyorum!</p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end gap-2 h-full justify-center">
+<p class="text-zinc-400 dark:text-zinc-500 text-xs">24/05/24</p>
+</div>
+</div>
+<!-- List Item 4: Unread -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="Profile picture of Spor Salonu Grubu" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuASbDVlzn0nR-JkoIch0Zmf5IUPEAMiiJjgXilJ9agPIJWWSC6-aSGp_osr1jA9j7Awtg0lLxAIUKgpbDCL2swt6NHw_LH6czFTF1uLj95dGAdVJnzaEbbpVgoOVSwYKfOl4yxA-UGFPR4ta4a4bFuqFzTQxO4R_IfQzqQwglIkkQrspoUzw7FPqEtO_aeCP7a-SQEm4zE-d2uWKiW16jxcVbjZfGGkig0bNgL2TSP-1qG40gyywNm9oOu27R3N7OVRu2fg9M1mE2Y");'></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-zinc-900 dark:text-white text-base font-bold leading-normal truncate">Spor Salonu Grubu</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal line-clamp-2">Ahmet: Arkadaşlar, bu hafta sonu kimler geliyor?</p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end gap-2 h-full justify-center">
+<p class="text-zinc-400 dark:text-zinc-500 text-xs">09:15</p>
+<div class="flex size-6 items-center justify-center rounded-full bg-primary text-white text-xs font-bold">5</div>
+</div>
+</div>
+<!-- List Item 5: Read -->
+<div class="flex items-center gap-4 bg-transparent px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="Profile picture of Beslenme Uzmanı" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6SmqnvRir3uSIy8dxFdymL3ljHfOLwhocigRHZouaEk4xZhdmrHEegxY0UBjz9bbM4eIDJXVWv_OV8ZECwMLOPxnvd_rDCwEafjp4HvvsdWgCUt7zMDPvQ8PXsQS6UaT8EWexpqdpiJd-XNnxVGhyPH79JcCcgkryy1qynlYeQ_EehDlCwl1Q3UFxWy7Qwle17nlxOcnOPVB8DMOMCeOYUsv1mrPDwMUe2A300UEW8OgEp46U4MaLwOLTKsDEymxDezlpAZyKqvM");'></div>
+<div class="absolute bottom-0 right-0 size-4 rounded-full bg-green-500 border-2 border-background-light dark:border-background-dark"></div>
+</div>
+<div class="flex flex-col justify-center flex-1 min-w-0">
+<p class="text-zinc-900 dark:text-white text-base font-bold leading-normal truncate">Beslenme Uzmanı</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal line-clamp-2">Merhaba, bu haftaki diyet planınızı gönderdim.</p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end gap-2 h-full justify-center">
+<p class="text-zinc-400 dark:text-zinc-500 text-xs">23/05/24</p>
+</div>
+</div>
+</div>
+</div>
+</body></html>

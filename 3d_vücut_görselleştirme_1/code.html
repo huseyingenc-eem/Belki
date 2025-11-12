@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>İlerleme Fotoğrafları</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#fa6c38",
+            "background-light": "#f8f6f5",
+            "background-dark": "#23150f",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-zinc-800 dark:text-white">
+<div class="flex h-full min-h-screen w-full flex-col">
+<header class="flex items-center justify-between p-4 pb-2">
+<button class="flex size-12 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold">İlerleme Fotoğrafları</h1>
+<div class="w-12"></div>
+</header>
+<main class="flex-1 overflow-y-auto p-4">
+<div class="grid grid-cols-3 gap-2">
+<div class="flex aspect-square flex-col items-center justify-center rounded-lg border-2 border-dashed border-zinc-300 dark:border-zinc-700">
+<span class="material-symbols-outlined text-4xl text-zinc-500 dark:text-zinc-400">add_a_photo</span>
+<p class="mt-2 text-center text-xs font-medium text-zinc-500 dark:text-zinc-400">Fotoğraf Ekle</p>
+</div>
+<div class="group relative aspect-square overflow-hidden rounded-lg">
+<img alt="Progress photo from 15 Haziran 2024" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTvt24_W7C30kB9n5viuiZdiHSc25fuwv2iK6HxqVdwz7B0AWsx1gScoFpIFwZsiws8qge--k4D-ydTS62k0xYmE0-2z47QQuJ7gfWqgdKXajhPIlDbfnmTiNxbb2adu0lSCCVwQouUBe8m_slGwLqWQUj6v1flS5UT9LlsyjvBKNjg6UiBZeTKfstsEqI3OtNAxdQlperz_xf64PJXF9ddR7xUuT10X1lL1LJortVYnoNmg0BPhiFPpJZQ6IK9tWLH4m_CP6hk-Y"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<p class="absolute bottom-2 left-2 text-xs font-semibold text-white">15 Haz 2024</p>
+<button class="absolute right-2 top-2 rounded-full bg-black/30 p-1 text-white opacity-0 transition-opacity group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">compare_arrows</span>
+</button>
+</div>
+<div class="group relative aspect-square overflow-hidden rounded-lg">
+<img alt="Progress photo from 01 Haziran 2024" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdyCDJSampynchfmBkiafiVgJP9WOI9_ssSmI_CLqSTDI0Z6sTuIs8M4d0ogpHYMIi-Uq2eP_tiX_8446_QVVHtifnAPPWGAnQRGlJn3BUUYn9EpVF63rc23K4sK6GE7974a2539tpEgtlz7F-Xr6lqOqYUc2zENk821Zes_h6P2fx8Cwyno77hJjVaxHfMpg98jEY0xMT0MwH14RNLMXDtKUFaBAAKbYnLKmFXabmfWfe7E9sjvvbTKIW9Df9MXd-4J6UHG1h1OA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<p class="absolute bottom-2 left-2 text-xs font-semibold text-white">01 Haz 2024</p>
+<button class="absolute right-2 top-2 rounded-full bg-black/30 p-1 text-white opacity-0 transition-opacity group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">compare_arrows</span>
+</button>
+</div>
+<div class="group relative aspect-square overflow-hidden rounded-lg">
+<img alt="Progress photo from 15 Mayıs 2024" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBXU8gUyC2CbRHdBrj8vaKWdlXM2ZfFvLGC_oqE0IifM3hA3HKU33qv3rAu4q2TNGZJ50q1eJPry8WR3HsK5FGqgONd1ukeW_b1EtQXQRfp9-OtIzO_4PNLuastgrQNgF5yFvuS9-Wkq2IlW4xXjHuTvaOIymMpQdEs0kKa1sKf1j1G9ZT2Ex-w0pqxAYtSILslIFV_XmQKpPoPdvb4gKhC5RPw9JgCHKDOw-il6uSHftC6VydCpIh4LPhunQncySzyTGychUC8PE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<p class="absolute bottom-2 left-2 text-xs font-semibold text-white">15 May 2024</p>
+<button class="absolute right-2 top-2 rounded-full bg-black/30 p-1 text-white opacity-0 transition-opacity group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">compare_arrows</span>
+</button>
+</div>
+<div class="group relative aspect-square overflow-hidden rounded-lg">
+<img alt="Progress photo from 01 Mayıs 2024" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2-ynpf3BZQvBM0dKelxybTJXxyq-5XkpCPGZFl9bjWajHFS1pbVJehnH7Qf5czViIvJYv11KYiBaY6uFG6wozJy5tUIHlw7Qjx1UkRx-zvwS3-eBJAB4HYXnTDI96Q06KVww38XKLIKup1YQAw5sQnFwZgjqrbDyDgbW1-abznXJh6t5QsRAO2YnAHRwRMwm5DwgdytjfZOe6JUHE3yvfEjQiu_OupEvIEjBNH0dEdde0MChubw_UbY3jVwN9ztF_P49LycgyB9I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<p class="absolute bottom-2 left-2 text-xs font-semibold text-white">01 May 2024</p>
+<button class="absolute right-2 top-2 rounded-full bg-black/30 p-1 text-white opacity-0 transition-opacity group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">compare_arrows</span>
+</button>
+</div>
+<div class="group relative aspect-square overflow-hidden rounded-lg">
+<img alt="Progress photo from 15 Nisan 2024" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuwZond4qBUjwpafrWRAHxbgvwXg1Gesg942nLnwUlWdaDJZ9wEE3YLnv_Slgd5LDuLQTMPQtvp7MPwuHAqctRjLgTOEbHGufmSSQ396HwizmQywd0MuRIcuCDJXoR7rNMRm42wKpsgA1zyGIs2p7PVNayFbdW07_2q8YRZLGtUYRsocngwHFiJNoXKYhYtoxy9vkE3PkrmWZ51XtJ-a1hYeZyogjkDwWOqnCZbFheCOktSyCIORatIHNhmiSOyLlb3pKSnmLKijU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<p class="absolute bottom-2 left-2 text-xs font-semibold text-white">15 Nis 2024</p>
+<button class="absolute right-2 top-2 rounded-full bg-black/30 p-1 text-white opacity-0 transition-opacity group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">compare_arrows</span>
+</button>
+</div>
+<div class="group relative aspect-square overflow-hidden rounded-lg">
+<img alt="Progress photo from 01 Nisan 2024" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMRBg2oz_aKIJa6X57_NJeRK4g3Bvc5ANBN2AE97oLUzBtmy5WeR86G4sniUkGJzuRGiBf4p0GE-PcZMIAgMtUQ8pW8hPBpcrtdyvakdX3vkO23cFmOhuGKSiW-RAB90n1tyR1kGO2FtQETKPO95umCXZe5Ue5BFtiFGmP7z8vq3wxHY5LjQ95QXUQ76eEswSpj4KtCZAbwccbTBJk361mUTibaEXP17NM1wBgyu2ziYrpU16Vyqu5TfgbMamTyh-0FgwNvBDMHrw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<p class="absolute bottom-2 left-2 text-xs font-semibold text-white">01 Nis 2024</p>
+<button class="absolute right-2 top-2 rounded-full bg-black/30 p-1 text-white opacity-0 transition-opacity group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">compare_arrows</span>
+</button>
+</div>
+</div>
+</main>
+<nav class="flex gap-2 border-t border-zinc-200 bg-background-light/80 px-4 pb-3 pt-2 backdrop-blur-sm dark:border-zinc-800 dark:bg-background-dark/80">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-xs font-medium">Anasayfa</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">fitness_center</span>
+</div>
+<p class="text-xs font-medium">Antrenman</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">accessibility_new</span>
+</div>
+<p class="text-xs font-medium">Vücut</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bar_chart</span>
+</div>
+<p class="text-xs font-medium">İlerleme</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-xs font-medium">Profil</p>
+</a>
+</nav>
+</div>
+
+</body></html>

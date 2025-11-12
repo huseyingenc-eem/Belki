@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>İlerleme Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#181311",
+              "card-light": "#ffffff",
+              "card-dark": "#271e1b",
+              "muted-light": "#6b7280",
+              "muted-dark": "#bba39b",
+              "border-light": "#e5e7eb",
+              "border-dark": "#3a2c27",
+              "text-light": "#111827",
+              "text-dark": "#ffffff",
+              "success": "#2ECC71",
+              "danger": "#E74C3C"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {
+                "DEFAULT": "0.75rem",
+                "lg": "1rem",
+                "xl": "1.5rem",
+                "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<header class="flex sticky top-0 items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-4 z-10 border-b border-border-light dark:border-border-dark">
+<button class="text-text-light dark:text-text-dark flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-text-light dark:text-text-dark text-lg font-bold flex-1 text-center pr-10">İlerleme</h1>
+</header>
+<main class="flex-1 pb-24">
+<div class="px-4 py-3">
+<div class="flex h-10 w-full items-center justify-center rounded-lg bg-gray-200 dark:bg-card-dark p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 text-muted-light dark:text-muted-dark has-[:checked]:bg-white dark:has-[:checked]:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-text-light dark:has-[:checked]:text-text-dark text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Hafta</span>
+<input class="sr-only" name="time-filter" type="radio" value="Hafta"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 text-muted-light dark:text-muted-dark has-[:checked]:bg-white dark:has-[:checked]:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-text-light dark:has-[:checked]:text-text-dark text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Ay</span>
+<input checked="" class="sr-only" name="time-filter" type="radio" value="Ay"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 text-muted-light dark:text-muted-dark has-[:checked]:bg-white dark:has-[:checked]:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-text-light dark:has-[:checked]:text-text-dark text-sm font-medium leading-normal transition-colors">
+<span class="truncate">6 Ay</span>
+<input class="sr-only" name="time-filter" type="radio" value="6 Ay"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 text-muted-light dark:text-muted-dark has-[:checked]:bg-white dark:has-[:checked]:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-text-light dark:has-[:checked]:text-text-dark text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Yıl</span>
+<input class="sr-only" name="time-filter" type="radio" value="Yıl"/>
+</label>
+</div>
+</div>
+<div class="px-4 py-3">
+<div class="flex w-full flex-col gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 md:p-6">
+<div class="flex justify-between items-center">
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal">Kilo Grafiği</p>
+<p class="text-muted-light dark:text-muted-dark text-sm">Son 30 gün</p>
+</div>
+<div class="text-right">
+<p class="text-text-light dark:text-text-dark tracking-tight text-3xl font-bold leading-tight truncate">75.5 kg</p>
+<p class="text-danger text-base font-medium leading-normal">-2.1kg</p>
+</div>
+</div>
+<div class="flex min-h-[200px] w-full flex-1 flex-col gap-4 py-4">
+<svg fill="none" height="100%" preserveAspectRatio="none" viewBox="0 0 475 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="chartGradient" x1="237.5" x2="237.5" y1="1" y2="149">
+<stop stop-color="#fa6c38" stop-opacity="0.2"></stop>
+<stop offset="1" stop-color="#fa6c38" stop-opacity="0"></stop>
+</linearGradient>
+</defs>
+<path d="M0 109C18.15 109 18.15 21 36.3 21C54.46 21 54.46 41 72.61 41C90.76 41 90.76 93 108.92 93C127.07 93 127.07 33 145.23 33C163.38 33 163.38 101 181.53 101C199.69 101 199.69 61 217.84 61C236 61 236 45 254.15 45C272.3 45 272.3 121 290.46 121C308.61 121 308.61 149 326.76 149C344.92 149 344.92 1 363.07 1C381.23 1 381.23 81 399.38 81C417.53 81 417.53 129 435.69 129C453.84 129 453.84 25 472 25V149H0V109Z" fill="url(#chartGradient)"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="#fa6c38" stroke-linecap="round" stroke-width="3"></path>
+<path d="M0 109 L 472 25" opacity="0.5" stroke="#fa6c38" stroke-dasharray="5 5" stroke-width="2"></path>
+<g transform="translate(363, 1)">
+<circle cx="0" cy="0" fill="#fa6c38" r="6" stroke="#f8f6f5" stroke-width="2"></circle>
+<foreignObject height="40" width="60" x="-30" y="-55">
+<div class="flex flex-col items-center justify-center p-2 rounded-md bg-card-dark text-white text-xs font-semibold shadow-lg" xmlns="http://www.w3.org/1999/xhtml">
+<span>72.1kg</span>
+<span class="opacity-70">24. gün</span>
+</div>
+</foreignObject>
+</g>
+</svg>
+<div class="flex justify-between -mt-2">
+<p class="text-muted-light dark:text-muted-dark text-xs font-medium">1</p>
+<p class="text-muted-light dark:text-muted-dark text-xs font-medium">5</p>
+<p class="text-muted-light dark:text-muted-dark text-xs font-medium">10</p>
+<p class="text-muted-light dark:text-muted-dark text-xs font-medium">15</p>
+<p class="text-muted-light dark:text-muted-dark text-xs font-medium">20</p>
+<p class="text-muted-light dark:text-muted-dark text-xs font-medium">25</p>
+<p class="text-muted-light dark:text-muted-dark text-xs font-medium">30</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 p-4">
+<div class="flex flex-col gap-1 rounded-xl p-4 border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+<p class="text-muted-light dark:text-muted-dark text-sm font-medium">Başlangıç</p>
+<p class="text-text-light dark:text-text-dark text-xl font-bold">82.3 kg</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-4 border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+<p class="text-muted-light dark:text-muted-dark text-sm font-medium">Güncel</p>
+<p class="text-text-light dark:text-text-dark text-xl font-bold">75.5 kg</p>
+</div>
+<div class="flex flex-col col-span-2 gap-1 rounded-xl p-4 border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark items-center text-center">
+<p class="text-muted-light dark:text-muted-dark text-sm font-medium">Değişim</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-success text-3xl">south</span>
+<p class="text-success text-3xl font-bold">6.8 kg</p>
+</div>
+</div>
+<div class="flex flex-col col-span-2 gap-1 rounded-xl p-4 border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark items-center text-center">
+<p class="text-muted-light dark:text-muted-dark text-sm font-medium">Ortalama Haftalık</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-success text-xl">south</span>
+<p class="text-text-light dark:text-text-dark text-xl font-bold">0.5 kg</p>
+</div>
+</div>
+</div>
+<div class="px-4 py-3">
+<div class="flex justify-between items-center mb-4">
+<h4 class="text-lg font-bold text-text-light dark:text-text-dark">Vücut Ölçüleri</h4>
+<button class="flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-sm font-semibold text-primary transition-colors hover:bg-primary/20">
+<span class="material-symbols-outlined">add</span>
+<span>Ölçü Ekle</span>
+</button>
+</div>
+<div class="flex flex-col gap-3">
+<a class="flex items-center gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 transition-colors hover:bg-gray-50 dark:hover:bg-white/5" href="#">
+<div class="flex-1">
+<p class="text-lg font-semibold text-text-light dark:text-text-dark">Göğüs</p>
+<div class="flex items-baseline gap-3">
+<p class="text-2xl font-bold text-text-light dark:text-text-dark">102 <span class="text-base font-medium text-muted-light dark:text-muted-dark">cm</span></p>
+<div class="flex items-center text-sm font-medium text-success">
+<span class="material-symbols-outlined text-base">south</span>
+<span>2 cm</span>
+</div>
+</div>
+</div>
+<div class="w-24 h-8">
+<svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 100 30">
+<path d="M0 20 L10 25 L20 15 L30 18 L40 10 L50 12 L60 20 L70 15 L80 10 L90 5 L100 10" fill="none" stroke="#2ECC71" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<span class="material-symbols-outlined text-muted-light dark:text-muted-dark">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 transition-colors hover:bg-gray-50 dark:hover:bg-white/5" href="#">
+<div class="flex-1">
+<p class="text-lg font-semibold text-text-light dark:text-text-dark">Bel</p>
+<div class="flex items-baseline gap-3">
+<p class="text-2xl font-bold text-text-light dark:text-text-dark">85 <span class="text-base font-medium text-muted-light dark:text-muted-dark">cm</span></p>
+<div class="flex items-center text-sm font-medium text-danger">
+<span class="material-symbols-outlined text-base">north</span>
+<span>1 cm</span>
+</div>
+</div>
+</div>
+<div class="w-24 h-8">
+<svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 100 30">
+<path d="M0 10 L10 5 L20 8 L30 12 L40 10 L50 15 L60 12 L70 18 L80 22 L90 25 L100 20" fill="none" stroke="#E74C3C" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<span class="material-symbols-outlined text-muted-light dark:text-muted-dark">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 transition-colors hover:bg-gray-50 dark:hover:bg-white/5" href="#">
+<div class="flex-1">
+<p class="text-lg font-semibold text-text-light dark:text-text-dark">Kalça</p>
+<div class="flex items-baseline gap-3">
+<p class="text-2xl font-bold text-text-light dark:text-text-dark">105 <span class="text-base font-medium text-muted-light dark:text-muted-dark">cm</span></p>
+<div class="flex items-center text-sm font-medium text-success">
+<span class="material-symbols-outlined text-base">south</span>
+<span>1.5 cm</span>
+</div>
+</div>
+</div>
+<div class="w-24 h-8">
+<svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 100 30">
+<path d="M0 25 L10 22 L20 20 L30 15 L40 18 L50 12 L60 10 L70 5 L80 8 L90 4 L100 2" fill="none" stroke="#2ECC71" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<span class="material-symbols-outlined text-muted-light dark:text-muted-dark">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 transition-colors hover:bg-gray-50 dark:hover:bg-white/5" href="#">
+<div class="flex-1">
+<p class="text-lg font-semibold text-text-light dark:text-text-dark">Kol</p>
+<div class="flex items-baseline gap-3">
+<p class="text-2xl font-bold text-text-light dark:text-text-dark">38 <span class="text-base font-medium text-muted-light dark:text-muted-dark">cm</span></p>
+<div class="flex items-center text-sm font-medium text-muted-light dark:text-muted-dark">
+<span class="material-symbols-outlined text-base">horizontal_rule</span>
+<span>0 cm</span>
+</div>
+</div>
+</div>
+<div class="w-24 h-8">
+<svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 100 30">
+<path d="M0 15 L10 12 L20 18 L30 15 L40 15 L50 12 L60 15 L70 18 L80 15 L90 15 L100 15" fill="none" stroke="#bba39b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<span class="material-symbols-outlined text-muted-light dark:text-muted-dark">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 transition-colors hover:bg-gray-50 dark:hover:bg-white/5" href="#">
+<div class="flex-1">
+<p class="text-lg font-semibold text-text-light dark:text-text-dark">Bacak</p>
+<div class="flex items-baseline gap-3">
+<p class="text-2xl font-bold text-text-light dark:text-text-dark">62 <span class="text-base font-medium text-muted-light dark:text-muted-dark">cm</span></p>
+<div class="flex items-center text-sm font-medium text-success">
+<span class="material-symbols-outlined text-base">south</span>
+<span>0.5 cm</span>
+</div>
+</div>
+</div>
+<div class="w-24 h-8">
+<svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 100 30">
+<path d="M0 20 L10 18 L20 15 L30 16 L40 12 L50 10 L60 8 L70 5 L80 6 L90 2 L100 4" fill="none" stroke="#2ECC71" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<span class="material-symbols-outlined text-muted-light dark:text-muted-dark">chevron_right</span>
+</a>
+</div>
+</div>
+</main>
+<footer class="fixed bottom-0 left-0 right-0 flex border-t border-border-light dark:border-border-dark bg-card-light/80 dark:bg-card-dark/80 backdrop-blur-sm px-2 pb-3 pt-2">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-muted-light dark:text-muted-dark" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-xs font-medium">Anasayfa</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-muted-light dark:text-muted-dark" href="#">
+<span class="material-symbols-outlined">fitness_center</span>
+<p class="text-xs font-medium">Antrenman</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-muted-light dark:text-muted-dark -mt-6" href="#">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white shadow-lg">
+<span class="material-symbols-outlined text-4xl">add</span>
+</div>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill">show_chart</span>
+<p class="text-xs font-bold">İlerleme</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-muted-light dark:text-muted-dark" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium">Profil</p>
+</a>
+</footer>
+</div>
+</body></html>

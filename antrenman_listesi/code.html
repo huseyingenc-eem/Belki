@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Antrenman Listesi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#fa6c38",
+                        "background-light": "#f8f6f5",
+                        "background-dark": "#23150f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex flex-col gap-2 p-4 pb-2">
+<div class="flex h-12 items-center justify-between">
+<div class="flex size-12 shrink-0 items-center">
+<h1 class="text-zinc-900 dark:text-white text-2xl font-bold tracking-tight">Antrenmanlarım</h1>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="flex h-12 cursor-pointer items-center justify-center overflow-hidden rounded-xl bg-transparent text-zinc-900 dark:text-white min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">tune</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Tabs -->
+<div class="sticky top-[80px] z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-4">
+<div class="flex border-b border-zinc-200 dark:border-white/10">
+<a class="relative flex flex-1 flex-col items-center justify-center py-3" href="#">
+<p class="text-primary text-sm font-bold leading-normal tracking-wide">Programlarım</p>
+<div class="absolute bottom-0 h-1 w-full rounded-full bg-primary"></div>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center py-3" href="#">
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-bold leading-normal tracking-wide">Keşfet</p>
+</a>
+</div>
+</div>
+<!-- Workout List -->
+<div class="flex flex-col gap-4 p-4">
+<!-- List Item with Progress -->
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-zinc-800/50 p-4">
+<div class="flex items-start gap-4">
+<div class="flex-1">
+<p class="text-zinc-900 dark:text-white text-lg font-bold leading-tight">Göğüs Gücü</p>
+<div class="mt-2 flex items-center gap-3 text-zinc-500 dark:text-zinc-400 text-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span>45 dk</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">local_fire_department</span>
+<span>Orta</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">fitness_center</span>
+<span>Göğüs</span>
+</div>
+</div>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20" data-alt="Person doing a bench press exercise" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBjjbhHt2qo8xWCrAYHp-QQvgBsrJwgOyjHKy03UsGe67fAobRa1VT_lZyLQaNL2nRa4-si2bd0UUpcGCzO-jXh9RnKTo3WJOMzgX6cLTHI0PIsVCN6u9GUVODMY5-EsjhhrXUPAFQ4Ub8-4mmnMIklIat1lyro_9yKlCc4ul1gWW2wKz3Ucf4O9HbP3fe4btIGAuILaohh5lcFOhQqZZzm0nEdlE8s8-mGH-O8a5zwwZti2N8gERVFFToJ2sUncUnEss66Ky5TGRs");'></div>
+</div>
+<div>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal mb-2">3/12 tamamlandı</p>
+<div class="rounded-full bg-zinc-200 dark:bg-zinc-700 h-1.5 w-full">
+<div class="h-1.5 rounded-full bg-primary" style="width: 25%;"></div>
+</div>
+</div>
+</div>
+<!-- List Item without Progress -->
+<div class="flex items-center gap-4 rounded-xl bg-white dark:bg-zinc-800/50 p-4">
+<div class="flex-1">
+<p class="text-zinc-900 dark:text-white text-lg font-bold leading-tight line-clamp-1">Full Body HIIT</p>
+<div class="mt-2 flex items-center gap-3 text-zinc-500 dark:text-zinc-400 text-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span>30 dk</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">local_fire_department</span>
+<span>Zor</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">fitness_center</span>
+<span>Tüm Vücut</span>
+</div>
+</div>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20" data-alt="Person doing a high-intensity interval training workout" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA4Ptq816kSqOsKeppnLm06MbvBj_2qyuW-5yz4uhM9rPLukT87EApSMC6pjBOGPa7R5Ppd9ZBTRxeTOJr45s06r8oGlf8MoVIehlbdmBo9nrmIjKIQIU5xMRE3rWZbsl7lJjvnAZJkvB9B7VQkidFvngrv6mIn92CHoSz_wQReQdg-CnYZg2P1rscUeyknYomEZ-gD51VvZFct6Nh1SFCs14CJU7z-FMeFCFNPv9CisSb7d9M8zRCrcQosjSyNEmLJ3Au8Qqpf4cY");'></div>
+</div>
+<!-- List Item with Progress -->
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-zinc-800/50 p-4">
+<div class="flex items-start gap-4">
+<div class="flex-1">
+<p class="text-zinc-900 dark:text-white text-lg font-bold leading-tight">Bacak Günü</p>
+<div class="mt-2 flex items-center gap-3 text-zinc-500 dark:text-zinc-400 text-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span>60 dk</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">local_fire_department</span>
+<span>Zor</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">fitness_center</span>
+<span>Bacak</span>
+</div>
+</div>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20" data-alt="Person doing squats with a barbell" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvGZJz2aVDaI0UIavm-CCYMGHjA1rEYkLUJYDQkWlKZ8s9VqktcYHY5DB-p2llKT86q9GMyUkhtt7-AhwSs9wNVx9pl0JpWHGtBpS3jM1J02IPyxmmvJXACftoa22GpVkuDOW7QLhOzuebU9upJOuRBfiEJmkko4wAs1imEXNWjN5ZuV3F3pJ757wB2WvPP72SIP-4dxCr4F-rKYnG2z0qAfaTpRKty6Rom9NKd64O217YrM76GhCm3euUqgPaEcX2Yh_sDIDFDkU");'></div>
+</div>
+<div>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal mb-2">9/15 tamamlandı</p>
+<div class="rounded-full bg-zinc-200 dark:bg-zinc-700 h-1.5 w-full">
+<div class="h-1.5 rounded-full bg-primary" style="width: 60%;"></div>
+</div>
+</div>
+</div>
+<!-- List Item without Progress -->
+<div class="flex items-center gap-4 rounded-xl bg-white dark:bg-zinc-800/50 p-4">
+<div class="flex-1">
+<p class="text-zinc-900 dark:text-white text-lg font-bold leading-tight line-clamp-1">Sabah Esnemesi</p>
+<div class="mt-2 flex items-center gap-3 text-zinc-500 dark:text-zinc-400 text-xs">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span>15 dk</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">local_fire_department</span>
+<span>Kolay</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">fitness_center</span>
+<span>Esneklik</span>
+</div>
+</div>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20" data-alt="Person doing a yoga pose outdoors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDo7y7rIOaQ_MS0mvB2-rBTy33xXMRmDtw4uccDiIjPI0-WZJ7QGrektdFTqJNtkKmkJiMALcD_RhlGnxoGC8xAQSNH3-Kl8UO19-whjdKia2ZTUNpkunnSz_8Bh9Fv_pFSIwr2m71H2HtWfVPAh4jxNG1AqxOSHhk0ntIPTl5ZUs-d3Jh-sHjLssqWlngkFMkI-JMgpRH1epzLKmjV8kt7TA9fayzqq9SJ4ntsUz9ljN9ABvQxPPETedPJSgfH4TIM5PkWXekqWgg");'></div>
+</div>
+</div>
+</div>
+</body></html>

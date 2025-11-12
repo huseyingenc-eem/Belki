@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fitness App Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ff6933",
+            "background-light": "#f8f6f5",
+            "background-dark": "#23140f",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex flex-col flex-grow justify-between p-4">
+<!-- Top Section: Image and Text -->
+<div class="flex flex-col">
+<!-- Page Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-5">
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+<div class="h-2 w-2 rounded-full bg-primary"></div>
+</div>
+<!-- Header Image -->
+<div class="@container">
+<div class="@[480px]:px-4 @[480px]:py-3">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden @[480px]:rounded-lg min-h-[280px]" data-alt="Stylized illustration of fitness analytics charts and graphs showing upward progress." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCY9vz6x2yTv3IbDhlC5kCIGm84ZMFngpu79SJd3YGbEtWy_Tq5BO0GZkyvnJE6uIkREZiP-SwvqzOx0fVNZo_C_PbwzMXE2L9Xu6Vm2MuzBGtCdY-hrwwN-fCxDzILXW7E9aZwZbyxU8yPyKJsPu5E7EbfcthH4gddznC5Ry_zWg2DHfZ7D4oYY-yjps7NLknDZdtE9nsQZDI5J8faI8-g2ykyk3mLdzZb_9S5OK7DZ9ycu-TRb9HCMHWeR4mxEst1GaGhY8KB0LM"); background-position: center 30%;'></div>
+</div>
+</div>
+<!-- Headline -->
+<h1 class="text-white tracking-light text-[32px] font-bold leading-tight px-4 text-center pb-3 pt-6">Track Your Progress</h1>
+<!-- Body Text -->
+<p class="text-white/70 text-base font-normal leading-normal pb-3 pt-1 px-4 text-center">
+          Monitor your workouts, see improvements over time, and stay motivated with detailed analytics.
+        </p>
+<!-- Charts -->
+<div class="flex flex-wrap gap-4 px-4 py-6">
+<div class="flex min-w-72 flex-1 flex-col gap-2 p-4 rounded-xl bg-background-light/5 dark:bg-background-dark/30">
+<p class="text-white/90 text-base font-medium leading-normal">Strength Increase</p>
+<p class="text-white tracking-light text-[32px] font-bold leading-tight truncate">15 kg</p>
+<div class="flex gap-1">
+<p class="text-white/50 text-base font-normal leading-normal">Last 4 Weeks</p>
+<p class="text-green-400 text-base font-medium leading-normal">+12%</p>
+</div>
+<div class="flex min-h-[140px] flex-1 flex-col gap-8 py-4">
+<svg fill="none" height="120" preserveaspectratio="none" viewbox="-3 0 478 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="paint0_linear_chart" x1="236" x2="236" y1="0" y2="120">
+<stop stop-color="#ff6933" stop-opacity="0.4"></stop>
+<stop offset="1" stop-color="#ff6933" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<path d="M0 87.2C18.1538 87.2 18.1538 16.8 36.3077 16.8C54.4615 16.8 54.4615 32.8 72.6154 32.8C90.7692 32.8 90.7692 74.4 108.923 74.4C127.077 74.4 127.077 26.4 145.231 26.4C163.385 26.4 163.385 80.8 181.538 80.8C199.692 80.8 199.692 48.8 217.846 48.8C236 48.8 236 36 254.154 36C272.308 36 272.308 96.8 290.462 96.8C308.615 96.8 308.615 119.2 326.769 119.2C344.923 119.2 344.923 0.799988 363.077 0.799988C381.231 0.799988 381.231 64.8 399.385 64.8C417.538 64.8 417.538 103.2 435.692 103.2C453.846 103.2 453.846 20 472 20V120H0V87.2Z" fill="url(#paint0_linear_chart)"></path>
+<path d="M0 87.2C18.1538 87.2 18.1538 16.8 36.3077 16.8C54.4615 16.8 54.4615 32.8 72.6154 32.8C90.7692 32.8 90.7692 74.4 108.923 74.4C127.077 74.4 127.077 26.4 145.231 26.4C163.385 26.4 163.385 80.8 181.538 80.8C199.692 80.8 199.692 48.8 217.846 48.8C236 48.8 236 36 254.154 36C272.308 36 272.308 96.8 290.462 96.8C308.615 96.8 308.615 119.2 326.769 119.2C344.923 119.2 344.923 0.799988 363.077 0.799988C381.231 0.799988 381.231 64.8 399.385 64.8C417.538 64.8 417.538 103.2 435.692 103.2C453.846 103.2 453.846 20 472 20" stroke="#ff6933" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Section: CTA Button -->
+<div class="flex flex-col gap-4 w-full pt-8">
+<button class="flex items-center justify-center w-full h-12 px-6 bg-primary text-white font-bold text-base rounded-full hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-dark transition-colors">
+          Başla
+        </button>
+</div>
+</div>
+</div>
+</body></html>

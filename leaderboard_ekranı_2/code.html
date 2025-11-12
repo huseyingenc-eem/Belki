@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Liderlik Tablosu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#fa6c38",
+            "background-light": "#f8f6f5",
+            "background-dark": "#23150f",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-zinc-800 dark:text-white text-2xl">arrow_back</span>
+</div>
+<h1 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Liderlik Tablosu</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-zinc-800 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">share</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow pb-32">
+<!-- Segmented Buttons -->
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-full bg-zinc-200 dark:bg-zinc-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-zinc-950 has-[:checked]:shadow-sm has-[:checked]:text-zinc-900 has-[:checked]:dark:text-white text-zinc-500 dark:text-zinc-400 text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Bu Hafta</span>
+<input checked="" class="invisible w-0" name="leaderboard-filter" type="radio" value="Bu Hafta"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-zinc-950 has-[:checked]:shadow-sm has-[:checked]:text-zinc-900 has-[:checked]:dark:text-white text-zinc-500 dark:text-zinc-400 text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Bu Ay</span>
+<input class="invisible w-0" name="leaderboard-filter" type="radio" value="Bu Ay"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-zinc-950 has-[:checked]:shadow-sm has-[:checked]:text-zinc-900 has-[:checked]:dark:text-white text-zinc-500 dark:text-zinc-400 text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Tüm Zamanlar</span>
+<input class="invisible w-0" name="leaderboard-filter" type="radio" value="Tüm Zamanlar"/>
+</label>
+</div>
+</div>
+<!-- Top 3 Podium -->
+<section class="grid grid-cols-2 gap-4 px-4 pt-4 items-end">
+<!-- 2nd Place -->
+<div class="relative flex flex-col items-center justify-end h-48 rounded-lg p-3 bg-gradient-to-b from-slate-300 to-slate-500 dark:from-slate-600 dark:to-slate-800 text-white">
+<div class="absolute -top-8 size-20 rounded-full bg-cover bg-center border-4 border-slate-400 dark:border-slate-700" data-alt="Portrait of the second place user" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-xWJugloJcNUWBpM04VmrSiEzH5UCnG9P3xzQH8laR_Tz1Qmq3tlQByXbEquPU7nVir-WynXRQECh6V9eNTHzdLjSGHXhbSyyOFIjYdgNvSo84qZ0eDigUaixZXz3-GG_vRTVqJUPwdpHrlRObRz5xOznDhd7LXxGXjISoNIHBCCK1CBuja5Ha-bDEwmRQdpFPEoqonPcTMmHS57z86H-WLyVDxXI8ytWiFY8PK3jjSHRP5JMUVi877_dZeQlN09EVrRvJjE-kUQ");'></div>
+<span class="material-symbols-outlined text-4xl text-slate-200" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<h4 class="font-semibold mt-1">Can Öztürk</h4>
+<h2 class="text-2xl font-black">14,830</h2>
+</div>
+<!-- 1st Place -->
+<div class="relative col-span-2 row-start-1 flex flex-col items-center justify-end h-56 rounded-lg p-3 bg-gradient-to-b from-amber-300 to-amber-600 dark:from-amber-500 dark:to-amber-800 text-white">
+<div class="absolute -top-10 size-24 rounded-full bg-cover bg-center border-4 border-amber-400 dark:border-amber-600" data-alt="Portrait of the first place user" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCQQ3OUPelvsZDsYiiCKQbGgB5pObCnIEv7SE0MF3hFwyb9svBEuOYD3k2xnLwNu7mD0fow4a7n2ndbcun0ak8P1TVV1zdsiIIGtsVbkCXMeI17onpfMUbHbE-T6nVIsjtz1WlYwkFog3gKtJbUOpz--2BZupsGddbkLeaA-zA78CN2WgOzSkRjB7f14IVfJ9JLV8LtEA5zPccpGI8ZkUqdolwtT9KvVlan1g81pZed6PLsJVGWcXIvr-nv0up7zo9U4gJ9RwHxZig");'></div>
+<span class="material-symbols-outlined text-5xl text-yellow-200" style="font-variation-settings: 'FILL' 1;">emoji_events</span>
+<h4 class="font-semibold mt-1 text-lg">Elif Yılmaz</h4>
+<h2 class="text-4xl font-black">15,120</h2>
+</div>
+<!-- 3rd Place -->
+<div class="relative flex flex-col items-center justify-end h-48 rounded-lg p-3 bg-gradient-to-b from-orange-400 to-orange-700 dark:from-orange-700 dark:to-orange-950 text-white">
+<div class="absolute -top-8 size-20 rounded-full bg-cover bg-center border-4 border-orange-500 dark:border-orange-800" data-alt="Portrait of the third place user" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCnYhIAmzULvSd6hbLfgTV_U0rtGtYya2ss9fejNVdAfTr7KgXpTlPZyj1tMldlL9MMAhpg_EIHOMWvplMxvQXBOSuooeexX60MMuN4WdIab5sKV1Lj3w4KZr5Nm5lV27_d8J16xV7JgQ7GgmC6dqZPCwkYXJ7d08Exm2LG8cBmohuYPc8lTMbvc7mZZNmE0JREL5q1LiVPi9Glns811z4RDxUI3-2MDhBjwe-W-CucTRrgA2vi7W5MzqPiIIwa7ndCVpZfHzgSxmU");'></div>
+<span class="material-symbols-outlined text-4xl text-orange-200" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<h4 class="font-semibold mt-1">Selin Demir</h4>
+<h2 class="text-2xl font-black">14,550</h2>
+</div>
+</section>
+<!-- Ranks 4+ List -->
+<section class="flex flex-col gap-2 mt-6 px-4">
+<!-- List Item -->
+<div class="flex items-center gap-4 bg-transparent px-2 min-h-14 justify-between">
+<div class="flex items-center gap-4 flex-1">
+<span class="text-xl font-bold text-zinc-400 dark:text-zinc-500 w-6 text-center">4</span>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="Portrait of Ahmet Kaya" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAiHBndONAKOm1LIRVEaPJVm8E6PbBNJJjiIYDJWGc4I8UGR-B0mcnDyBe9rhDDpG6fHkUtFfU0bxeEwiWi2xh-mZqTCmse0i8u-W9dmH5cb7qRdLK9ruearpEHoA64lvrCNPfQbBAQccj6C5J8GMrBCLzvnZEGUBzOgbJXlyGrWwOKX4IA30dv_7JtC8NWaXch52PkfWnj1-E9yHLgW5vf1D9vXbLRFQiTcMHtHfDmWXx5oD581JTPgHiGyei3id8sjO9muwZYQNM");'></div>
+<p class="text-zinc-800 dark:text-white text-base font-semibold leading-normal flex-1 truncate">Ahmet Kaya</p>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<p class="text-zinc-800 dark:text-white text-base font-medium leading-normal">13,980</p>
+<span class="material-symbols-outlined text-green-500 text-xl">arrow_upward</span>
+</div>
+</div>
+<!-- List Item -->
+<div class="flex items-center gap-4 bg-transparent px-2 min-h-14 justify-between">
+<div class="flex items-center gap-4 flex-1">
+<span class="text-xl font-bold text-zinc-400 dark:text-zinc-500 w-6 text-center">5</span>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="Portrait of Zeynep Arslan" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBuHppt5-tpuYQwutN5NWz_4V-VfCa9bAPJoDc4NOnAmBqdy5hSVUsGDdSQdDm9JHWBse5ow40EV15G16_RcCtK6SvVoUcG4s4JazBWeZCU4WZMEHfRq5D6P00GC0tUcKr3f7e7QC60zFVz7c0L6p2DS-fwfxvJWhRZQAXTZ5rBZqLh2yci06wZopGvpJUzhh-Y-KchUROeRlbEfoEcA_9jS1EuwZ5Dh671bTBQhSIg4OBNUSlLsfVZVBEHH0tU5DxaGf17Xxh-RXQ");'></div>
+<p class="text-zinc-800 dark:text-white text-base font-semibold leading-normal flex-1 truncate">Zeynep Arslan</p>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<p class="text-zinc-800 dark:text-white text-base font-medium leading-normal">13,620</p>
+<span class="material-symbols-outlined text-red-500 text-xl">arrow_downward</span>
+</div>
+</div>
+<!-- List Item -->
+<div class="flex items-center gap-4 bg-transparent px-2 min-h-14 justify-between">
+<div class="flex items-center gap-4 flex-1">
+<span class="text-xl font-bold text-zinc-400 dark:text-zinc-500 w-6 text-center">6</span>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="Portrait of Mustafa Çelik" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2Iy6ldf6TTIkkxn3V-jZH6qbHwyiAYkukJF32xZ6_63kDJybug31baV-PpMKY1DodHQUIR5wf0AwXfTnDQfMqglb8PyNi5zO3PcnGyK9jcqqam4ZA6RKWmRIogi-jUZwRENXZ3VA5y1XtB_An8qjHETkAAD_7CILoDqhI4mjgdqjy9bEKDeWnSWyifAGC__LPJYPH5nmY6_B5Z17tIQB5aPNGWtQVKT1kvNjWQhrxbG4EfAYl10qOjYydb91VelPDQYq3HNtxdx4");'></div>
+<p class="text-zinc-800 dark:text-white text-base font-semibold leading-normal flex-1 truncate">Mustafa Çelik</p>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<p class="text-zinc-800 dark:text-white text-base font-medium leading-normal">13,110</p>
+<span class="material-symbols-outlined text-green-500 text-xl">arrow_upward</span>
+</div>
+</div>
+<!-- List Item -->
+<div class="flex items-center gap-4 bg-transparent px-2 min-h-14 justify-between">
+<div class="flex items-center gap-4 flex-1">
+<span class="text-xl font-bold text-zinc-400 dark:text-zinc-500 w-6 text-center">7</span>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="Portrait of Ayşe Aydın" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC7uoxK2u3eci-JYHOn8LJto9D5BeP1wCxa9KcYaHZsa9vw6ZzthZrBMhcGg1_UwLUmChtH_ubAOtS0-N4U3cSXAh4uXisQXmZzF9Wh-57tW9Kqu290mWNA3rWdhpgePh-JH1Mt_WkCeOVQqnJ9kI2KT5l3pLwHVPXCVBFFtopi9dmcZdMo9uNfyKTwBaK-uNE3FPh5QNMFTzl-SexWMd-TE6jLiWlV0xdDyH2vV3XCGnWeDMjvXWl2NN8o2rZzB2gIaYpx4BbgYQ8");'></div>
+<p class="text-zinc-800 dark:text-white text-base font-semibold leading-normal flex-1 truncate">Ayşe Aydın</p>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<p class="text-zinc-800 dark:text-white text-base font-medium leading-normal">12,950</p>
+<span class="material-symbols-outlined text-red-500 text-xl">arrow_downward</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Card (User's Rank) -->
+<footer class="fixed bottom-0 left-0 right-0 p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center gap-4 bg-primary/20 dark:bg-primary/20 p-3 rounded-lg">
+<div class="flex items-center gap-4 flex-1">
+<span class="text-xl font-bold text-primary dark:text-primary-300 w-6 text-center">23</span>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="Portrait of current user" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBmjQEfu9CrqPc0ObfPhNew9wNLLLUJrWfVsVHFi4Yx358bDtQlZyBvaeP0bdCaRkD9izOuphqKHDYN9ACswX2MJvPeoJyW78WTqWqobsZV9SfRB51MOs-Rg3DPyn3NvJBvheNs8gS9l-b6Td64jtW98Hd0wcIaDtZRb32MZlUQ_mfcnrQx0Y1RD4YwemfsLBafggUPLeRQ9pcdIjPrlMIbTsSacoFtZFiWNq_GTziw4kgzitoSaBE5DRu01HE_W_MFI4smzGk1mQ8");'></div>
+<div class="flex-1 truncate">
+<p class="text-zinc-500 dark:text-primary/80 text-xs font-medium">Senin Sıran</p>
+<p class="text-primary dark:text-white text-base font-semibold leading-tight">Mert Güneş</p>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<p class="text-primary dark:text-white text-base font-bold leading-normal">9,870</p>
+<span class="material-symbols-outlined text-green-500 text-xl">arrow_upward</span>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

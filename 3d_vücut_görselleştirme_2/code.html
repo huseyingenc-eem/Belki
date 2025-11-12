@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>3D Vücut Görselleştirme</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .heat-map-gradient {
+            background: linear-gradient(to right, #39FF14, yellow, #FF3131);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between flex-shrink-0">
+<div class="flex size-12 shrink-0 items-center text-zinc-800 dark:text-white">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-zinc-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">3D Vücut Görselleştirme</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-zinc-800 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<div class="text-zinc-800 dark:text-white">
+<span class="material-symbols-outlined text-2xl">fullscreen</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Segmented Buttons -->
+<div class="flex px-4 py-3 flex-shrink-0">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-zinc-200 dark:bg-zinc-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-background-light has-[:checked]:dark:bg-zinc-950 has-[:checked]:shadow-sm has-[:checked]:text-primary text-zinc-500 dark:text-zinc-400 text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Ön</span>
+<input checked="" class="invisible w-0" name="view-toggle" type="radio" value="Ön"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-background-light has-[:checked]:dark:bg-zinc-950 has-[:checked]:shadow-sm has-[:checked]:text-primary text-zinc-500 dark:text-zinc-400 text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Arka</span>
+<input class="invisible w-0" name="view-toggle" type="radio" value="Arka"/>
+</label>
+</div>
+</div>
+<!-- Main Content: Image and Overlay -->
+<div class="flex w-full grow flex-col px-4 relative">
+<!-- 3D Model Placeholder -->
+<div class="w-full flex-1 bg-center bg-no-repeat bg-contain" data-alt="3D model of a human body with a heat map showing muscle engagement, from green to red." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB7pFo4SASCWT-baFH4Hsx56jdguPJWgeIwFA_WrlEx8qsAiqF6Kcaczp_pWKr063izEmHPBumnGFz75JJvoz-WfbUsl0vQeXfgOLNzMbRKqsPdwWpZCOj9_ONT7KWjVC_CwWMAPeNTNaeu2iFrMMN2IeR1-W4O89eNHlXk3hNyc3c9fAvLH4r1ggjz96qyPLWTtqqfBsLAY5WKhTu_DNunfAT04Oid4OrziQ8hhasCClTrDQE7qvgn2jbgX_bpzCFTw2KG-_kany4");'></div>
+<!-- Muscle Name Overlay -->
+<div class="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2">
+<div class="bg-black/50 backdrop-blur-sm text-white text-sm font-semibold py-2 px-4 rounded-full shadow-lg">
+                Pectoralis Major
+            </div>
+</div>
+</div>
+<!-- Progress Bar / Heat Map Legend -->
+<div class="flex flex-col gap-2 p-4 flex-shrink-0">
+<div class="rounded-full heat-map-gradient h-2"></div>
+<div class="flex justify-between">
+<p class="text-zinc-500 dark:text-zinc-400 text-xs font-normal leading-normal">Az Çalışılmış</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs font-normal leading-normal">Çok Çalışılmış</p>
+</div>
+</div>
+<!-- Bottom Nav Bar -->
+<div class="flex gap-2 border-t border-zinc-200 dark:border-zinc-800 bg-background-light dark:bg-background-dark/80 backdrop-blur-sm px-4 pb-3 pt-2 flex-shrink-0">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Anasayfa</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">fitness_center</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Antrenman</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">accessibility_new</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Vücut</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">bar_chart</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">İlerleme</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-zinc-500 dark:text-zinc-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Profil</p>
+</a>
+</div>
+</div>
+</body></html>

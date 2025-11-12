@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Category Leaderboards</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#fa6c38",
+            "background-light": "#f8f6f5",
+            "background-dark": "#181311",
+            "card-light": "#ffffff",
+            "card-dark": "#271e1b",
+            "text-light-primary": "#1A1A1A",
+            "text-dark-primary": "#ffffff",
+            "text-light-secondary": "#6b7280",
+            "text-dark-secondary": "#bba39b",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "1rem", "lg": "1.5rem", "xl": "2rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 backdrop-blur-sm">
+<button class="text-text-light-primary dark:text-text-dark-primary flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-text-light-primary dark:text-text-dark-primary text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Category Leaderboards</h1>
+<div class="size-12 shrink-0"></div>
+</header>
+<!-- Chips / Category Selector -->
+<div class="flex gap-3 px-4 py-3 overflow-x-auto whitespace-nowrap">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-5 pr-5 shadow-sm">
+<p class="text-white text-sm font-semibold leading-normal">Running</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-5 pr-5">
+<p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Cycling</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-5 pr-5">
+<p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Weightlifting</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-5 pr-5">
+<p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Swimming</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-5 pr-5">
+<p class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal">Yoga</p>
+</button>
+</div>
+<main class="flex-1 px-4 pb-32">
+<!-- Top 3 Section -->
+<h2 class="text-text-light-primary dark:text-text-dark-primary text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-5">Top 3</h2>
+<div class="flex flex-col gap-4">
+<!-- 1st Place Card -->
+<div class="flex items-center gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm border border-transparent dark:border-[#FFD700]/30">
+<div class="flex items-center gap-4 flex-1">
+<span class="text-3xl font-bold" style="color: #FFD700;">1</span>
+<img class="size-12 rounded-full object-cover" data-alt="Profile picture of Jordan K." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdgDOJ--YzlJP5SPxBeJSiJtewBBhBf8i-nxRhQjLOPcodPGDfFOdIkxE9jmd4vh9fud1OzhgKGpMkJ4CxAliONVjeZxPiiaCe8gUCrAneEYXcChvA-awlxOcZLeU6sZxlRHXDiWQ4bzettDcQqVPkgsUN5DRGIXi9uQw-Mkmf3rYj1hZDqDBAmDu-Qyua4_i_YKCE5YOt9ptOpJdtxFR8th2XV7ZFg3Ro3NLA2XCLYQubjNcbcAQdAve62Ow5_oG8KdoVr2uIe38"/>
+<div class="flex-1">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-bold leading-tight">Jordan K.</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Fastest Mile</p>
+</div>
+</div>
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-semibold">5:30</p>
+</div>
+<!-- 2nd Place Card -->
+<div class="flex items-center gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm border border-transparent dark:border-[#C0C0C0]/30">
+<div class="flex items-center gap-4 flex-1">
+<span class="text-3xl font-bold" style="color: #C0C0C0;">2</span>
+<img class="size-12 rounded-full object-cover" data-alt="Profile picture of Alex R." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtm8gZHb16BaaqwtmRpYUue93fG8GunX_Kp0IcmWfYZyUEBEnN5Hh1otwgG-1enwLRAWy3gZUMs3kCCWIr41_jxfZzV9JHdSASNUMAjvdr7R8W47eCDku8nks2ciBP6n1Y9BNisUnES6zCtw0fktT7RQTeMmdRrZi8aWezoYXL4S998ogPQabQSzADBrfCuSSiGLFdOAgvo15vCuJEm4PHg1F54Yz4m2Xa5bTU53inlicpHGfH558NJ9usF99oxhUCIrIuprUfclE"/>
+<div class="flex-1">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-bold leading-tight">Alex R.</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Fastest Mile</p>
+</div>
+</div>
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-semibold">5:45</p>
+</div>
+<!-- 3rd Place Card -->
+<div class="flex items-center gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm border border-transparent dark:border-[#CD7F32]/30">
+<div class="flex items-center gap-4 flex-1">
+<span class="text-3xl font-bold" style="color: #CD7F32;">3</span>
+<img class="size-12 rounded-full object-cover" data-alt="Profile picture of Sam P." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkEYRCXl6GVDjMuhGgRJFZJZu-y5ZjOhwHslOcscfOI5UnIZfkHlz9BC0LN58wtJZkLc99MItCUN61psFezo6IpuGY-DoVHP-3J_TPdE2lKKr4enZamirBaoPyco6L9J6EWPkQVy4tCdsTdY1Ij_MFyEDk_QOvcdAtCD7YUZVA8wn7LY0JedCZlaMbGMscy9PTBOcN3xGgKnxVuJoNzbuqaGUVPTv6ubrFnzVBgmnGmiq8IKfvqrrBCX60GeVv4MmgPNefOEBU9yU"/>
+<div class="flex-1">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-bold leading-tight">Sam P.</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Fastest Mile</p>
+</div>
+</div>
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-semibold">5:52</p>
+</div>
+</div>
+<!-- Rest of the Leaderboard -->
+<h2 class="text-text-light-primary dark:text-text-dark-primary text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-8">Ranks 4 - 100</h2>
+<div class="flex flex-col gap-1">
+<!-- List Item 4 -->
+<div class="flex items-center gap-4 rounded-lg bg-transparent p-4">
+<span class="text-text-light-secondary dark:text-text-dark-secondary w-6 text-center text-lg font-semibold">4</span>
+<img class="size-11 rounded-full object-cover" data-alt="Profile picture of Chris B." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtRuS1iECMSOzMKDg9As_I4NI5qC3GKJR3g2LH-Pw_WgnEHmuNRtMEgAYKbrsv5l_Et6ZY1Xh1arLnF0c8QwQ9_5gAM2KgtuDJaTxafTVEJFaCFyttSR9r13t9ePelT5f9DTzJmsJYBs6b07-SOjn48cwkpHyb6IQ68Qmxz1Ux4Y-6kh0T3CnkPuyvRzPgx2N0Yzgie8GxCGXtv6LFr337F50W6__952bQ7xhbtmu692CfiUn80MnricVhL_mh58D70T5ay3UM_q0"/>
+<div class="flex-1">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-semibold leading-tight">Chris B.</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Fastest Mile: 6:01</p>
+</div>
+<span class="material-symbols-outlined text-green-500">arrow_upward</span>
+</div>
+<!-- List Item 5 -->
+<div class="flex items-center gap-4 rounded-lg bg-transparent p-4">
+<span class="text-text-light-secondary dark:text-text-dark-secondary w-6 text-center text-lg font-semibold">5</span>
+<img class="size-11 rounded-full object-cover" data-alt="Profile picture of Mike L." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhorv417WvwQzE7_7tfbqC4MRv9vkVnVYqxGXIefUCY-GacSqJRltF5lyhAzKPP7axZYTY3PuPfzeG8HBNm_5E9O6h3AiTh5G2iqHa5lD_mI_Hi9xuFTdRkXAwKeh5B1SndMOKxgJS8DQAO_VqOapaqHZzM5_9rPmZUTRkGluZ4LFSbNs6rfnDMm_fIjuwsF68GGEjVeBFAE4r41Py_l4hL02Yzfj8FRZ9bAor7dtAAvwF7VPpMStmyDQ-wLst7jVjlSi9knI1tlM"/>
+<div class="flex-1">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-semibold leading-tight">Mike L.</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Fastest Mile: 6:05</p>
+</div>
+<span class="material-symbols-outlined text-gray-500">horizontal_rule</span>
+</div>
+<!-- List Item 6 -->
+<div class="flex items-center gap-4 rounded-lg bg-transparent p-4">
+<span class="text-text-light-secondary dark:text-text-dark-secondary w-6 text-center text-lg font-semibold">6</span>
+<img class="size-11 rounded-full object-cover" data-alt="Profile picture of Jessica W." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8WEGdCoLyquPE4LFAblxNUBImz55uHMC9M5PTzsCkafDuBJxFxuasQlOuT4B2SS2dA3ofl5Qis0WHalv9mSF2IWWH7-FGswb3OH9RS_3d_n3w0tBr6i2WSncEgqsIx6xU7j4fRtyvYrHwGb3vG6ONT8OnvhwkUT2r2kSfZVBHXaDsk5YUQZYRp4ZjjNUrkj0Ml-HI9-xlwWGOgp8CLqUtVxDXHiIzpRM1vDwIwucXBs8KcfJZz9KU3Lrj0NHl3zhkHcXqf_JbUXs"/>
+<div class="flex-1">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-semibold leading-tight">Jessica W.</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Fastest Mile: 6:10</p>
+</div>
+<span class="material-symbols-outlined text-red-500">arrow_downward</span>
+</div>
+<!-- List Item 7 -->
+<div class="flex items-center gap-4 rounded-lg bg-transparent p-4">
+<span class="text-text-light-secondary dark:text-text-dark-secondary w-6 text-center text-lg font-semibold">7</span>
+<img class="size-11 rounded-full object-cover" data-alt="Profile picture of Emily C." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkbBxjHj9qiqyQwSGwJVuob53MBr7lclu8VvSY12w02B21MLhqmPN5D7lwvFjHxPcnN2PS33j-i8ElbMs2iB-Hl-X9uLMiO3Y6KPDl4FLt5rV9O-M6M-r3a5_-VFzNCYljYXfpdppTlBtUwv62uUy1SV1cGFMOTfFGnyY8JsnvMQdl7UXnFonv2CFkhYmgjWakHdEv3MkOWpL6cNmUV_wlwRXDht1o9whQeMk5Uo1KedBZUnKgBP1PlaA5JPX3W-vHdtjgf-g7AkA"/>
+<div class="flex-1">
+<p class="text-text-light-primary dark:text-text-dark-primary text-base font-semibold leading-tight">Emily C.</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal">Fastest Mile: 6:12</p>
+</div>
+<span class="material-symbols-outlined text-green-500">arrow_upward</span>
+</div>
+</div>
+</main>
+<!-- Sticky User Rank Card -->
+<footer class="fixed bottom-0 left-0 right-0 z-10 p-4 bg-transparent">
+<div class="flex items-center gap-4 rounded-lg bg-primary/20 dark:bg-primary/30 p-4 shadow-[0_-4px_12px_rgba(0,0,0,0.1)] backdrop-blur-sm border border-primary/30 dark:border-primary/50">
+<span class="text-text-light-primary dark:text-text-dark-primary w-6 text-center text-lg font-bold">23</span>
+<img class="size-11 rounded-full object-cover" data-alt="Profile picture of the current user." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6PZLfzbCEEaqx16OT10jOlU9l-vfYeM_LvjHMfWrqeH1Cv2-zKpj7ytJfKeE2crny7uXShV-UwMJjkFET6-PVMHEwp765QBpotORW8Cs8kyxsItKEKG3AoRhF7x58HlTeCYb00Uyok4KHtCfBVYmdnn4R1uiuTQgoeMjOooTKmz2vJo-ac5ra0G1BA37EIJk_iTlLHXzIM1B7ONohWmjrJO27Y-8pp8_bNvoXZm5GHuxfB1_C3yq4VcXrUYhMU6JHFHAWdsUBrdo"/>
+<div class="flex-1">
+<p class="text-primary text-base font-bold leading-tight">Your Rank</p>
+<p class="text-text-light-primary dark:text-text-dark-primary text-sm font-normal leading-normal">Fastest Mile: 7:15</p>
+</div>
+<span class="material-symbols-outlined text-green-500">arrow_upward</span>
+</div>
+</footer>
+</div>
+</body></html>

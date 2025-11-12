@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RIR/RPE Tracking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-hidden">
+<!-- Background content placeholder -->
+<div class="absolute inset-0 flex flex-col p-6 text-neutral-600 dark:text-neutral-400">
+<h1 class="text-3xl font-bold text-neutral-800 dark:text-neutral-200">Workout in Progress...</h1>
+<p class="mt-2">This is the underlying screen.</p>
+</div>
+<!-- Bottom Sheet Wrapper -->
+<div class="absolute inset-0 flex h-full w-full flex-col justify-end bg-black/60">
+<!-- Bottom Sheet Content -->
+<div class="relative flex flex-col bg-background-light dark:bg-background-dark rounded-t-xl">
+<!-- Bottom Sheet Handle -->
+<div class="flex h-5 w-full items-center justify-center pt-3">
+<div class="h-1.5 w-10 rounded-full bg-neutral-300 dark:bg-neutral-700"></div>
+</div>
+<!-- Close Button -->
+<button class="absolute top-4 right-4 flex h-8 w-8 items-center justify-center rounded-full bg-neutral-200 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-400">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+<!-- Headline Text -->
+<h3 class="text-neutral-900 dark:text-white tracking-light text-2xl font-bold leading-tight px-4 text-center pb-1 pt-5">Set 3 completed! ✓</h3>
+<!-- Body Text -->
+<p class="text-neutral-600 dark:text-neutral-400 text-base font-normal leading-normal pb-3 pt-1 px-4 text-center">How many more reps could you have done?</p>
+<!-- Segmented Buttons -->
+<div class="flex px-4 py-3">
+<div class="flex h-12 flex-1 items-center justify-center rounded-full bg-neutral-200 dark:bg-neutral-800/50 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-neutral-900/80 has-[:checked]:shadow-md has-[:checked]:text-neutral-900 dark:has-[:checked]:text-white text-neutral-500 dark:text-neutral-400 text-sm font-medium leading-normal transition-all">
+<span class="truncate">RIR</span>
+<input checked="" class="invisible w-0" name="rir-rpe-toggle" type="radio" value="RIR"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-neutral-900/80 has-[:checked]:shadow-md has-[:checked]:text-neutral-900 dark:has-[:checked]:text-white text-neutral-500 dark:text-neutral-400 text-sm font-medium leading-normal transition-all">
+<span class="truncate">RPE</span>
+<input class="invisible w-0" name="rir-rpe-toggle" type="radio" value="RPE"/>
+</label>
+</div>
+</div>
+<!-- Wheel Picker / Horizontal Scroller -->
+<div class="relative flex items-center justify-center py-4">
+<!-- Center Indicator -->
+<div class="absolute left-1/2 top-1/2 h-16 w-16 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-primary"></div>
+<div class="flex w-full overflow-x-scroll no-scrollbar snap-x snap-mandatory" style="scroll-padding: 0 50%;">
+<div class="flex items-center justify-start flex-shrink-0" style="width: 50%;"></div>
+<div class="flex items-center">
+<div class="flex h-14 w-14 flex-shrink-0 snap-center items-center justify-center rounded-full text-lg font-bold text-neutral-400 dark:text-neutral-600">0</div>
+<div class="flex h-14 w-14 flex-shrink-0 snap-center items-center justify-center rounded-full text-lg font-bold text-neutral-400 dark:text-neutral-600">1</div>
+<div class="flex h-14 w-14 flex-shrink-0 snap-center items-center justify-center rounded-full text-lg font-bold text-neutral-500 dark:text-neutral-500">2</div>
+<div class="flex h-14 w-14 flex-shrink-0 snap-center items-center justify-center rounded-full text-lg font-bold text-neutral-500 dark:text-neutral-500">3</div>
+<div class="flex h-14 w-14 flex-shrink-0 snap-center items-center justify-center rounded-full text-lg font-bold text-neutral-600 dark:text-neutral-400">4</div>
+<div class="flex h-14 w-14 flex-shrink-0 snap-center items-center justify-center rounded-full text-2xl font-bold text-neutral-900 dark:text-white">5</div>
+<div class="flex h-14 w-14 flex-shrink-0 snap-center items-center justify-center rounded-full text-lg font-bold text-neutral-600 dark:text-neutral-400">6</div>
+<div class="flex h-14 w-14 flex-shrink-0 snap-center items-center justify-center rounded-full text-lg font-bold text-neutral-500 dark:text-neutral-500">7</div>
+<div class="flex h-14 w-14 flex-shrink-0 snap-center items-center justify-center rounded-full text-lg font-bold text-neutral-500 dark:text-neutral-500">8</div>
+<div class="flex h-14 w-14 flex-shrink-0 snap-center items-center justify-center rounded-full text-lg font-bold text-neutral-400 dark:text-neutral-600">9</div>
+<div class="flex h-14 w-14 flex-shrink-0 snap-center items-center justify-center rounded-full text-lg font-bold text-neutral-400 dark:text-neutral-600">10</div>
+</div>
+<div class="flex items-center justify-end flex-shrink-0" style="width: 50%;"></div>
+</div>
+</div>
+<!-- Emoji Visual Aid -->
+<div class="flex justify-between items-center px-6 pt-2 pb-6">
+<span class="text-3xl">😰</span>
+<span class="text-3xl">😊</span>
+<span class="text-3xl">😎</span>
+</div>
+<div class="flex justify-between items-start px-5 -mt-5 text-xs text-neutral-500 dark:text-neutral-400">
+<span class="text-center">Max<br/>Effort</span>
+<span class="text-center">Good<br/>Form</span>
+<span class="text-center">Very<br/>Light</span>
+</div>
+<!-- CTA Button -->
+<div class="px-4 py-4 sm:py-6">
+<button class="flex h-14 w-full items-center justify-center rounded-full bg-primary text-lg font-bold text-white shadow-lg transition-transform active:scale-95">
+                        Quick Log
+                    </button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

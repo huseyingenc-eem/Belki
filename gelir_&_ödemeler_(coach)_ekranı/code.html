@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gelir &amp; Ödemeler</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-[#231510] p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-white text-2xl">arrow_back</span>
+</div>
+<h1 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Gelir &amp; Ödemeler</h1>
+<div class="flex size-12 shrink-0"></div>
+</div>
+<!-- Current Balance Card -->
+<div class="p-4">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-[#351f18] p-4 gap-3">
+<p class="text-[#cc9f8e] text-sm font-normal leading-normal">Mevcut Bakiye</p>
+<p class="text-white text-4xl font-bold leading-tight tracking-[-0.015em]">₺2,450.00</p>
+<div class="flex items-end justify-end mt-2">
+<button class="flex min-w-[84px] w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-4 bg-primary text-white text-base font-medium leading-normal">
+<span class="truncate">Para Çek</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Monthly Earnings Summary Section -->
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-4">Aylık Kazanç Özeti</h2>
+<!-- Segmented Buttons -->
+<div class="flex px-4 py-2">
+<div class="flex h-10 flex-1 items-center justify-center rounded-xl bg-[#4a2c21] p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-[#231510] has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-[#cc9f8e] text-sm font-medium leading-normal">
+<span class="truncate">Son 3 Ay</span>
+<input checked="" class="invisible w-0" name="earnings-period" type="radio" value="Son 3 Ay"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-[#231510] has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-[#cc9f8e] text-sm font-medium leading-normal">
+<span class="truncate">Son 6 Ay</span>
+<input class="invisible w-0" name="earnings-period" type="radio" value="Son 6 Ay"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-[#231510] has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-[#cc9f8e] text-sm font-medium leading-normal">
+<span class="truncate">Son 1 Yıl</span>
+<input class="invisible w-0" name="earnings-period" type="radio" value="Son 1 Yıl"/>
+</label>
+</div>
+</div>
+<!-- Chart -->
+<div class="flex flex-wrap gap-4 px-4 py-4">
+<div class="flex min-w-72 flex-1 flex-col gap-2">
+<div class="flex min-h-[180px] flex-1 flex-col gap-8">
+<svg fill="none" height="148" preserveaspectratio="none" viewbox="-3 0 478 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H326.769H0V109Z" fill="url(#paint0_linear_1131_5935)"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="#fa6c38" stroke-linecap="round" stroke-width="3"></path>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="paint0_linear_1131_5935" x1="236" x2="236" y1="1" y2="149">
+<stop stop-color="#fa6c38" stop-opacity="0.4"></stop>
+<stop offset="1" stop-color="#fa6c38" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<div class="flex justify-around">
+<p class="text-[#cc9f8e] text-[13px] font-bold leading-normal tracking-[0.015em]">Nisan</p>
+<p class="text-[#cc9f8e] text-[13px] font-bold leading-normal tracking-[0.015em]">Mayıs</p>
+<p class="text-[#cc9f8e] text-[13px] font-bold leading-normal tracking-[0.015em]">Haziran</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Transactions Section -->
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Son İşlemler</h2>
+<div class="flex flex-col gap-2 px-4">
+<div class="flex items-center gap-4 rounded-xl p-3 bg-[#351f18]">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-[#4a2c21]">
+<span class="material-symbols-outlined text-[#0bda12]">trending_up</span>
+</div>
+<div class="flex-1">
+<p class="text-white font-medium">Antrenman Programı Satışı</p>
+<p class="text-sm text-[#cc9f8e]">Can Yılmaz, 14 Haziran</p>
+</div>
+<p class="text-lg font-bold text-[#0bda12]">+₺150.00</p>
+</div>
+<div class="flex items-center gap-4 rounded-xl p-3 bg-[#351f18]">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-[#4a2c21]">
+<span class="material-symbols-outlined text-[#cc9f8e]">trending_down</span>
+</div>
+<div class="flex-1">
+<p class="text-white font-medium">Para Çekme</p>
+<p class="text-sm text-[#cc9f8e]">12 Haziran</p>
+</div>
+<p class="text-lg font-bold text-white">-₺500.00</p>
+</div>
+<div class="flex items-center gap-4 rounded-xl p-3 bg-[#351f18]">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-[#4a2c21]">
+<span class="material-symbols-outlined text-[#0bda12]">trending_up</span>
+</div>
+<div class="flex-1">
+<p class="text-white font-medium">Beslenme Danışmanlığı</p>
+<p class="text-sm text-[#cc9f8e]">Ayşe Kaya, 10 Haziran</p>
+</div>
+<p class="text-lg font-bold text-[#0bda12]">+₺250.00</p>
+</div>
+</div>
+<!-- Payment Methods Section -->
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-8">Ödeme Yöntemleri</h2>
+<div class="flex flex-col gap-2 px-4">
+<div class="flex items-center gap-4 rounded-xl p-3 bg-[#351f18]">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-[#4a2c21]">
+<span class="material-symbols-outlined text-primary">account_balance</span>
+</div>
+<div class="flex-1">
+<p class="text-white font-medium">Banka Hesabı</p>
+<p class="text-sm text-[#cc9f8e]">TR... •••• 1234</p>
+</div>
+</div>
+<button class="flex items-center justify-center gap-2 rounded-xl h-14 p-3 border-2 border-dashed border-[#4a2c21] text-[#cc9f8e] hover:bg-[#4a2c21]/50 mt-2">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-medium">Yeni Ödeme Yöntemi Ekle</span>
+</button>
+</div>
+<!-- Earnings Details Link -->
+<div class="px-4 pt-8 pb-10">
+<a class="flex items-center justify-between rounded-xl p-4 bg-[#351f18]" href="#">
+<p class="text-white font-medium">Kazanç Detayları</p>
+<span class="material-symbols-outlined text-[#cc9f8e]">chevron_right</span>
+</a>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Koç Arama/Keşfet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="flex items-center p-4 pb-2 justify-between sticky top-0 z-10 bg-background-light dark:bg-background-dark">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-zinc-900 dark:text-white">arrow_back</span>
+</div>
+<h1 class="text-lg font-bold leading-tight tracking-tight text-zinc-900 dark:text-white flex-1 text-center">Koç Arama/Keşfet</h1>
+<div class="size-12 shrink-0"></div> <!-- Spacer for centering title -->
+</header>
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full bg-zinc-200 dark:bg-zinc-800">
+<div class="text-zinc-500 dark:text-zinc-400 flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-zinc-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-zinc-500 dark:placeholder:text-zinc-400 px-4 pl-2 text-base font-normal leading-normal" placeholder="Koç ara..." value=""/>
+</div>
+</label>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-3 px-4 py-2 overflow-x-auto">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/20 text-primary pl-4 pr-2">
+<p class="text-sm font-medium leading-normal">Uzmanlık alanı</p>
+<span class="material-symbols-outlined text-lg">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-white pl-4 pr-2">
+<p class="text-sm font-medium leading-normal">Fiyat aralığı</p>
+<span class="material-symbols-outlined text-lg">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-white pl-4 pr-2">
+<p class="text-sm font-medium leading-normal">Deneyim</p>
+<span class="material-symbols-outlined text-lg">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-white pl-4 pr-2">
+<p class="text-sm font-medium leading-normal">Derecelendirme</p>
+<span class="material-symbols-outlined text-lg">expand_more</span>
+</button>
+</div>
+<!-- Coach List -->
+<main class="flex flex-col gap-4 p-4">
+<!-- Coach Card 1 -->
+<div class="flex items-center gap-4 rounded-xl border border-zinc-200 dark:border-zinc-800 p-4">
+<img class="shrink-0 rounded-full h-16 w-16 object-cover" data-alt="Profile picture of Aslı Yılmaz" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVuYqPHsArmBHl6_dbOEiDhHWjFr3iSMmiMpXPaJ4b2nSeRjbJMr5fvVzRzICU0Rh-G4bJVA_BtABWJqZOdb7jCjFTFEVFNOtx-gTJLD1Tk-tHTZT1SYjaMZiDkKaDyltSqYjGXXBFCBCPY3mYKvf4qyFpg9ID2xz10xjnJfTKLUMzCw-NPClkqOtYq5Zgwm9_lAZkfk2ZZoMgwc0XatiIONrHKS6FY6i6cWO-CuNSlOCTAjaiaVPUa09y4N1b0h0gNpB6ivzjHz0"/>
+<div class="flex-grow">
+<div class="flex items-center gap-1.5">
+<p class="text-base font-bold text-zinc-900 dark:text-white">Aslı Yılmaz</p>
+<span class="material-symbols-outlined text-blue-500 text-lg" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="text-sm text-zinc-600 dark:text-zinc-400">Vücut Geliştirme • Beslenme</p>
+<div class="flex items-center gap-1 text-sm text-zinc-600 dark:text-zinc-400 mt-1">
+<span class="material-symbols-outlined text-amber-400 text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<p>4.8 (120 yorum)</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<p class="text-base font-bold text-primary">500 TL/ay</p>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-transparent text-primary text-sm font-medium leading-normal w-fit border border-primary hover:bg-primary/10">
+<span class="truncate">Detaylar</span>
+</button>
+</div>
+</div>
+<!-- Coach Card 2 -->
+<div class="flex items-center gap-4 rounded-xl border border-zinc-200 dark:border-zinc-800 p-4">
+<img class="shrink-0 rounded-full h-16 w-16 object-cover" data-alt="Profile picture of Berk Can" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfGh3YHzPlcKCgVeMo32HUHWpDf9pF6_qnsD8T0_y8nxejUSC5KcR78lqzKeSSc8lbUEMU-ULDS7wdUEkFxLQ3NUqqr8rvaZBW9ogFkChhJJ9uRXkZ1IjPiBW4vTAmVr2m7BMwlGfq72Z0JuxbDHPMFqdM97vnFgNW42oJ9IGvbnswNQIc1uzLDGhY6bqcfVCjRMtkV9dKk7H77w8_xYhikWfFtWnG3qH6yn80FkCG0MDApu4sMPRhRUuYJliKkhDpPGnULAHyNS4"/>
+<div class="flex-grow">
+<div class="flex items-center gap-1.5">
+<p class="text-base font-bold text-zinc-900 dark:text-white">Berk Can</p>
+<span class="material-symbols-outlined text-blue-500 text-lg" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="text-sm text-zinc-600 dark:text-zinc-400">Yoga • Pilates</p>
+<div class="flex items-center gap-1 text-sm text-zinc-600 dark:text-zinc-400 mt-1">
+<span class="material-symbols-outlined text-amber-400 text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<p>4.9 (98 yorum)</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<p class="text-base font-bold text-primary">650 TL/ay</p>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-transparent text-primary text-sm font-medium leading-normal w-fit border border-primary hover:bg-primary/10">
+<span class="truncate">Detaylar</span>
+</button>
+</div>
+</div>
+<!-- Coach Card 3 -->
+<div class="flex items-center gap-4 rounded-xl border border-zinc-200 dark:border-zinc-800 p-4">
+<img class="shrink-0 rounded-full h-16 w-16 object-cover" data-alt="Profile picture of Elif Kaya" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM8oGekaSItuYtR0Wqll-w4CitUW6OUa-57k-ffOdv__NjpI0HMLXAeGdxqEU7lck9gT-RuF_UZBlT0YS3wlIRSlFeA321qLp3OXQffxYgOLjFTK_ErpDai4svk9Lw8uuGdAlZHtf0KIXa8MzYMsXTpR0tHeCi5NF1h0zZqwWZfKN3qrq1w_NG5T8sbXAD2TQ0mZ8OxfPhYVSsCuBIXo4jhYqTkkOIeQvEPPsx02B5vgzodYB7Obi0oSq-G4yEzufZUN7GrQn-mBQ"/>
+<div class="flex-grow">
+<div class="flex items-center gap-1.5">
+<p class="text-base font-bold text-zinc-900 dark:text-white">Elif Kaya</p>
+</div>
+<p class="text-sm text-zinc-600 dark:text-zinc-400">Crossfit • Fonksiyonel Antrenman</p>
+<div class="flex items-center gap-1 text-sm text-zinc-600 dark:text-zinc-400 mt-1">
+<span class="material-symbols-outlined text-amber-400 text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<p>4.7 (75 yorum)</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<p class="text-base font-bold text-primary">550 TL/ay</p>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-transparent text-primary text-sm font-medium leading-normal w-fit border border-primary hover:bg-primary/10">
+<span class="truncate">Detaylar</span>
+</button>
+</div>
+</div>
+<!-- Coach Card 4 -->
+<div class="flex items-center gap-4 rounded-xl border border-zinc-200 dark:border-zinc-800 p-4">
+<img class="shrink-0 rounded-full h-16 w-16 object-cover" data-alt="Profile picture of Can Demir" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIofgRUQfXQCdGn02F9r7jgjKTtk4SFDxprCJp1LCriTJ7dULWZAOUdfONRXbPzrZk6mWr2PzLPykw1IcZuz42uqBDvyvyrr5v6dcLLQNYSOyT_WtyjuV4SgvTIt37GaQ3QlfmJ6ONxlFy6zr9vMVMQIvKf_HbMPMmA0sWF-ycVhMCYwRiFbVDCVkymgOocePKQvAWhixCJ1PMLRodEnftHqyxiDzv39uoXser80-F-YhBCSEpczG1_MgNfAn2e21GCtRe6B8NAew"/>
+<div class="flex-grow">
+<div class="flex items-center gap-1.5">
+<p class="text-base font-bold text-zinc-900 dark:text-white">Can Demir</p>
+<span class="material-symbols-outlined text-blue-500 text-lg" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="text-sm text-zinc-600 dark:text-zinc-400">Koşu • Atletizm</p>
+<div class="flex items-center gap-1 text-sm text-zinc-600 dark:text-zinc-400 mt-1">
+<span class="material-symbols-outlined text-amber-400 text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<p>5.0 (42 yorum)</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<p class="text-base font-bold text-primary">400 TL/ay</p>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-transparent text-primary text-sm font-medium leading-normal w-fit border border-primary hover:bg-primary/10">
+<span class="truncate">Detaylar</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</body></html>

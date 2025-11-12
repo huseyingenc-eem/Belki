@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-screen w-full flex-col bg-background-light dark:bg-background-dark">
+<!-- Header -->
+<div class="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-white/10 bg-background-light dark:bg-background-dark px-4 py-3 shadow-sm">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-zinc-700 dark:text-zinc-300">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<div class="flex items-center gap-3 flex-1">
+<div class="relative">
+<div class="w-10 h-10 rounded-full bg-cover bg-center" data-alt="Profile picture of Jane Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBap-FKjIMETK6LRcNUzx2tMQterOoeaJeNralhAc1bF2xDDsZycdM5bSMLaJehfQUiGAcyBAQI2cW_AL8nzt9tZhzWnuBhn88r3UbGF0Bu2w09klrxT_IHrURlaXiRtgVr6Gbpv1qVytyZY4Fa-QGHVf7YZYOoHsUuJsUj1zQCAV-zrccYJNeBmqu2GCdbkpKdaICyoG-PO-b7REFTn5t-a3Af8U4FctcMJvuc9buGMqvT8X9K1obezL63uDJyfH9WcC3aIpsKtsg");'></div>
+<div class="absolute bottom-0 right-0 h-3 w-3 rounded-full border-2 border-background-dark bg-green-500"></div>
+</div>
+<div class="flex flex-col">
+<h2 class="text-zinc-900 dark:text-white text-base font-bold leading-tight">Jane Doe</h2>
+<p class="text-green-500 text-xs font-medium">Online</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-transparent text-zinc-700 dark:text-zinc-300">
+<span class="material-symbols-outlined text-2xl">videocam</span>
+</button>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-transparent text-zinc-700 dark:text-zinc-300">
+<span class="material-symbols-outlined text-2xl">call</span>
+</button>
+</div>
+</div>
+<!-- Messages Area -->
+<div class="flex-1 overflow-y-auto p-4 space-y-6">
+<!-- Received Message -->
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Avatar of Jane Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAD8bQkaU85mwvkVasS_8_kd1jEcARKR4jM0sH_Qmq3kVgEOncuzmq0nDFUHdJZp20Ar5QynUiN0dKN4QXV1ItnQHl-zX85cDYQThYCFB_gWFGcPLuzTa52tUZ28vSf77GJh6jm1BSCiETOnynkwUXODStapd29lOFdn89qJUG0CoGvoCb5E9QKMbIn45Nry0Bvyv6hAapKQsov-0YF8aSMBlrUwlWu4VbWaeL4HsVcBKsh4yd-lqjdJBn3hdFMForjzSxf-my1hSM");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<div class="text-base font-normal leading-normal flex max-w-[360px] rounded-t-lg rounded-br-lg px-4 py-3 bg-zinc-200 dark:bg-zinc-800 text-zinc-900 dark:text-white">
+                        Hey, could you please send me your latest measurements when you have a moment?
+                    </div>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs font-normal">10:43 AM</p>
+</div>
+</div>
+<!-- Sent Message -->
+<div class="flex items-end gap-3 justify-end">
+<div class="flex flex-1 flex-col gap-1 items-end">
+<div class="text-base font-normal leading-normal flex max-w-[360px] rounded-t-lg rounded-bl-lg px-4 py-3 bg-primary text-white">Sure, I'll do it now. Which ones do you need?</div>
+<div class="flex items-center gap-1 text-zinc-500 dark:text-zinc-400 text-xs font-normal">
+<span>10:45 AM</span>
+<span class="material-symbols-outlined text-base text-primary">done_all</span>
+</div>
+</div>
+</div>
+<!-- Received Message: Measurement Request Card -->
+<div class="flex items-end gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-8 shrink-0" data-alt="Avatar of Jane Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAwrHYT93_tlm1EEEVaWo5sHXSYy-5-Dk4BkkldER9IdRtxEf1MdQgwMu4rjFoNp251r3fiDNtcmWq3pYarUuXxEG2smusRfaZ9ccNx4ZzorTIFtZy5LOnbc2hcSweKOf7NdL0R7onKIxqpJtgnk0vNY-vs0E82SgNtox7XAzJV6HlZ16otZ-xcx1XwjrVcnM-43WmNcNt6J7-RNC1pDKsn2_IK73snlaRinfLwvsYXCoEMYiXetOHLuvpyW4CZ3QpKaZO2ZEXu26U");'></div>
+<div class="flex flex-col items-stretch justify-start rounded-lg bg-zinc-200 dark:bg-zinc-800 w-full max-w-sm">
+<div class="flex w-full flex-col items-stretch justify-center gap-2 p-4">
+<p class="text-zinc-900 dark:text-white text-base font-bold leading-tight">Ölçü İsteği</p>
+<div class="flex flex-col gap-1">
+<p class="text-zinc-600 dark:text-zinc-300 text-sm font-normal leading-normal">• Kilo (kg)</p>
+<p class="text-zinc-600 dark:text-zinc-300 text-sm font-normal leading-normal">• Vücut Yağ Oranı (%)</p>
+<p class="text-zinc-600 dark:text-zinc-300 text-sm font-normal leading-normal">• Göğüs (cm)</p>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<button class="flex min-w-[84px] flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-medium leading-normal">
+<span class="truncate">Gönder</span>
+</button>
+<button class="flex min-w-[84px] flex-1 cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-zinc-300 dark:bg-zinc-700 text-zinc-900 dark:text-white text-sm font-medium leading-normal">
+<span class="truncate">Reddet</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Sent Message: Workout Share Card -->
+<div class="flex items-end gap-3 justify-end">
+<div class="p-0 max-w-sm ml-auto">
+<div class="flex items-stretch justify-between gap-4 rounded-lg bg-primary/20 dark:bg-zinc-800 p-4">
+<div class="flex flex-[2_2_0px] flex-col gap-3">
+<div class="flex flex-col gap-1">
+<p class="text-zinc-900 dark:text-white text-base font-bold leading-tight">Full Body Workout</p>
+<p class="text-zinc-600 dark:text-zinc-300 text-sm font-normal leading-normal">A complete workout plan to build strength.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-9 px-4 bg-primary text-white text-sm font-medium leading-normal w-fit">
+<span class="truncate">View Details</span>
+</button>
+</div>
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex-1" data-alt="A person lifting weights for a full body workout" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSjIfUuyUc3i4zS4HhNoUIq0vTAnW7O4_jN4lZO7PcXx1rrhvqlwWBy6XVimSRUhL0ASTX2Msu2vPtnL_mAokX_7IiErcPRioJu-ZE5arEwtqY157E_M4ZKxb8kiaBWqmVL9F07ScyJoLTq1Z-gFKiUaiMhbaXNmgbPfEl53VnBQaiqueuec46yyVuOJJdPMoUnOuLuH6SFKRlkkwyTc-D-xYiiJXuzuRVGfISABG1ManLcFO8EwqA1n5L4oeFD7AYiMq8dOu4G9Y");'></div>
+</div>
+</div>
+</div>
+<!-- Sent Message: Progress Photo Card -->
+<div class="flex items-end gap-3 justify-end">
+<div class="flex flex-1 flex-col gap-1 items-end">
+<div class="max-w-[250px] rounded-lg overflow-hidden">
+<img class="w-full h-auto object-cover" data-alt="Progress photo showing a person's physique." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXgRflNBZE-OCK0RlK_-ZVIfxL0pwvwdKlnbLhugIRGvVg3obCBCN-qw_j0-yfmeOs2VG7Xb7I7sOAKOmQSTYK_piCrPD2cdMHUtC_57DhQwfmrUBHS8Zi0z7giK-p3vUJmZgkIa63YhMVprTRvjcURB1MAsrP7K7vn1d2MxYPHWcfdTISe8S9Z9Kzw4mjfZbL61JB0lCeF5FeNVTk8IiXUb8ZGtX8-sJLwc9N3kmGjh6sngg0HWmuedFNc3GzZSeD3dILzFSNUdo"/>
+</div>
+<div class="flex items-center gap-1 text-zinc-500 dark:text-zinc-400 text-xs font-normal">
+<span>10:51 AM</span>
+<span class="material-symbols-outlined text-base text-zinc-400">done</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Input Area -->
+<div class="sticky bottom-0 flex items-center gap-2 bg-background-light dark:bg-background-dark p-4 border-t border-white/10">
+<button class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-zinc-200 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+<div class="relative flex-1">
+<input class="w-full h-12 rounded-full border-0 bg-zinc-200 dark:bg-zinc-800 pl-4 pr-12 text-zinc-900 dark:text-white placeholder:text-zinc-500 focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="Type a message..." type="text"/>
+</div>
+<button class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">send</span>
+</button>
+</div>
+</div>
+</body></html>

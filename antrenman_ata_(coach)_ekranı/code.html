@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assign New Workout</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+              "surface-dark": "#351f18",
+              "surface-light": "#efebe9",
+              "border-dark": "#6a3f2f",
+              "border-light": "#d7ccc8",
+              "text-primary-dark": "#ffffff",
+              "text-primary-light": "#1C1C1E",
+              "text-secondary-dark": "#cc9f8e",
+              "text-secondary-light": "#795548"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .form-select {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23cc9f8e' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+        background-position: right 0.5rem center;
+        background-repeat: no-repeat;
+        background-size: 1.5em 1.5em;
+        padding-right: 2.5rem;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 backdrop-blur-sm">
+<button class="text-text-primary-light dark:text-text-primary-dark flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Antrenman Ata</h2>
+</div>
+<main class="flex-1 px-4 py-3">
+<div class="flex flex-col gap-6">
+<!-- Athlete Selection -->
+<div class="flex flex-col">
+<label class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal pb-2" for="athlete-select">Sporcu Seçimi</label>
+<select class="form-select w-full appearance-none resize-none overflow-hidden rounded-xl text-text-primary-light dark:text-text-primary-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark h-14 placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark p-[15px] text-base font-normal leading-normal" id="athlete-select">
+<option>Bir sporcu seçin</option>
+<option>Ahmet Yılmaz</option>
+<option>Ayşe Kaya</option>
+<option>Mehmet Öztürk</option>
+</select>
+</div>
+<!-- Workout Selection -->
+<div class="flex flex-col">
+<label class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal pb-2" for="workout-select">Antrenman Seçimi</label>
+<select class="form-select w-full appearance-none resize-none overflow-hidden rounded-xl text-text-primary-light dark:text-text-primary-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark h-14 placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark p-[15px] text-base font-normal leading-normal" id="workout-select">
+<option>Bir antrenman arayın</option>
+<option>Bacak Günü - İleri Seviye</option>
+<option>Tüm Vücut HIIT</option>
+<option>Göğüs &amp; Triceps Güç</option>
+</select>
+</div>
+<!-- Date and Time Selection -->
+<div class="flex w-full flex-wrap items-end gap-4">
+<div class="flex flex-col min-w-40 flex-1">
+<label class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal pb-2" for="date-input">Tarih</label>
+<div class="relative">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-text-primary-light dark:text-text-primary-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark h-14 placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark p-[15px] pl-12 text-base font-normal leading-normal" id="date-input" placeholder="Tarih Seçin" type="text"/>
+<span class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-text-secondary-light dark:text-text-secondary-dark">calendar_today</span>
+</div>
+</div>
+<div class="flex flex-col min-w-40 flex-1">
+<label class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal pb-2" for="time-input">Saat</label>
+<div class="relative">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-text-primary-light dark:text-text-primary-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark h-14 placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark p-[15px] pl-12 text-base font-normal leading-normal" id="time-input" placeholder="Saat Seçin" type="text"/>
+<span class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-text-secondary-light dark:text-text-secondary-dark">schedule</span>
+</div>
+</div>
+</div>
+<!-- Recurrence Frequency -->
+<div>
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal pb-3 pt-2">Tekrar Sıklığı</h3>
+<div class="grid grid-cols-3 gap-2 rounded-xl bg-surface-light dark:bg-surface-dark p-1">
+<button class="rounded-lg px-2 py-2.5 text-sm font-semibold text-text-primary-light dark:text-text-primary-dark transition">Tek Seferlik</button>
+<button class="bg-primary rounded-lg px-2 py-2.5 text-sm font-semibold text-white shadow transition">Haftalık</button>
+<button class="rounded-lg px-2 py-2.5 text-sm font-semibold text-text-primary-light dark:text-text-primary-dark transition">Aylık</button>
+</div>
+</div>
+<!-- Notes for Athlete -->
+<div class="flex flex-col">
+<label class="text-text-primary-light dark:text-text-primary-dark text-base font-medium leading-normal pb-2" for="notes">Sporcuya Notlar (İsteğe Bağlı)</label>
+<textarea class="form-textarea w-full resize-none overflow-hidden rounded-xl text-text-primary-light dark:text-text-primary-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark p-[15px] text-base font-normal leading-normal" id="notes" placeholder="Sporcu için notlarınızı ekleyin..." rows="4"></textarea>
+</div>
+</div>
+</main>
+<!-- CTA Button -->
+<div class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 p-4 pt-2 backdrop-blur-sm">
+<button class="w-full h-14 rounded-xl bg-primary text-white font-bold text-base flex items-center justify-center transition-transform active:scale-95">Antrenman Ata</button>
+</div>
+</div>
+</body></html>

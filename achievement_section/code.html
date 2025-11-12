@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Achievements Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#fa6c38",
+            "background-light": "#f8f6f5",
+            "background-dark": "#23150f",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<button class="text-slate-800 dark:text-slate-200 flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Profile</h1>
+<div class="size-10 shrink-0"></div> <!-- Spacer for centering title -->
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto">
+<!-- Profile Header -->
+<div class="flex flex-col items-center gap-2 p-4 pt-6">
+<div class="relative">
+<img class="h-24 w-24 rounded-full object-cover border-4 border-primary" data-alt="A fit person looking determined" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOmIWjPXAEeCbm41bEyNLCqgId4BwFNtVFM0KMSjuPUwxLIjYX91Pxcu4q5KNTYLUOCMINR86UCVeYzrzvJYgeYeY7HP4PyvtjjLZRKJG6wPp9tznfSmfCBCnsGnT4a_P0WlFxeBEWdb87vDZmMT7mEnQxlV05RSfCVmiimIL5cPHL9HIERztPffF6t36fmZcvHkHiyRDLRRw-mw3Npu3kPn6eT9C_e2PEQrllamBv6yUAdXCnIDnnAAjZMqtD2eNn0PfMa9xx9DA"/>
+</div>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">Alex Doe</h2>
+<p class="text-sm text-slate-500 dark:text-slate-400">Joined November 2022</p>
+</div>
+<!-- Stats Section -->
+<div class="grid grid-cols-3 gap-px bg-slate-200 dark:bg-slate-700 mx-4 rounded-xl overflow-hidden my-6">
+<div class="flex flex-col items-center justify-center gap-1 p-4 bg-background-light dark:bg-background-dark">
+<p class="text-xl font-bold text-slate-900 dark:text-white">128</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Workouts</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-1 p-4 bg-background-light dark:bg-background-dark">
+<p class="text-xl font-bold text-slate-900 dark:text-white">72h</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Time</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-1 p-4 bg-background-light dark:bg-background-dark">
+<p class="text-xl font-bold text-slate-900 dark:text-white">32k</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Calories</p>
+</div>
+</div>
+<!-- Section Header for Achievements -->
+<h3 class="text-slate-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Başarılar</h3>
+<!-- Carousel for Achievements -->
+<div class="flex overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch px-4 gap-4">
+<!-- Unlocked Badge Card -->
+<div class="flex flex-col gap-2.5 text-center min-w-[112px] w-[112px] items-center">
+<div class="flex items-center justify-center bg-primary/20 rounded-full w-20 h-20">
+<span class="material-symbols-outlined text-primary text-4xl">directions_run</span>
+</div>
+<div>
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-snug">İlk 10K Koşusu</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-tight">15.10.2023</p>
+</div>
+</div>
+<!-- Unlocked Badge Card -->
+<div class="flex flex-col gap-2.5 text-center min-w-[112px] w-[112px] items-center">
+<div class="flex items-center justify-center bg-primary/20 rounded-full w-20 h-20">
+<span class="material-symbols-outlined text-primary text-4xl">local_fire_department</span>
+</div>
+<div>
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-snug">7 Günlük Seri</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-tight">12.10.2023</p>
+</div>
+</div>
+<!-- Locked Badge Card -->
+<div class="flex flex-col gap-2.5 text-center min-w-[112px] w-[112px] items-center">
+<div class="relative flex items-center justify-center bg-slate-200 dark:bg-slate-700 rounded-full w-20 h-20">
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 text-4xl">flag</span>
+<div class="absolute inset-0 bg-slate-300/30 dark:bg-slate-800/30 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 text-2xl">lock</span>
+</div>
+</div>
+<div class="opacity-60">
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-snug">Maraton Bitti</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-tight">Kilitli</p>
+</div>
+</div>
+<!-- Locked Badge Card -->
+<div class="flex flex-col gap-2.5 text-center min-w-[112px] w-[112px] items-center">
+<div class="relative flex items-center justify-center bg-slate-200 dark:bg-slate-700 rounded-full w-20 h-20">
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 text-4xl">timer</span>
+<div class="absolute inset-0 bg-slate-300/30 dark:bg-slate-800/30 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 text-2xl">lock</span>
+</div>
+</div>
+<div class="opacity-60">
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-snug">En Hızlı Mil</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-tight">Kilitli</p>
+</div>
+</div>
+<!-- Locked Badge Card -->
+<div class="flex flex-col gap-2.5 text-center min-w-[112px] w-[112px] items-center">
+<div class="relative flex items-center justify-center bg-slate-200 dark:bg-slate-700 rounded-full w-20 h-20">
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 text-4xl">calendar_month</span>
+<div class="absolute inset-0 bg-slate-300/30 dark:bg-slate-800/30 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 text-2xl">lock</span>
+</div>
+</div>
+<div class="opacity-60">
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-snug">Ayda 30 Antrenman</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-tight">Kilitli</p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-5"></div>
+</main>
+<!-- Bottom Nav Bar -->
+<nav class="flex gap-2 border-t border-slate-200 dark:border-slate-700 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-4 pb-3 pt-2 sticky bottom-0 z-10">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">fitness_center</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Workouts</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">groups</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Community</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Profile</p>
+</a>
+</nav>
+</div>
+</body></html>

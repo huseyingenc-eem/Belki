@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Leaderboard UI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#fa6c38",
+            "background-light": "#f8f6f5",
+            "background-dark": "#23150f",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 1,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-zinc-800 dark:text-white">arrow_back</span>
+</div>
+<h1 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Liderlik Tablosu</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-zinc-800 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</header>
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-full bg-zinc-200 dark:bg-zinc-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-primary has-[:checked]:text-white text-zinc-600 dark:text-zinc-400 has-[:checked]:dark:text-white text-sm font-medium leading-normal transition-colors duration-200">
+<span class="truncate">Bu Hafta</span>
+<input checked="" class="invisible w-0" name="leaderboard-time" type="radio" value="Bu Hafta"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-primary has-[:checked]:text-white text-zinc-600 dark:text-zinc-400 has-[:checked]:dark:text-white text-sm font-medium leading-normal transition-colors duration-200">
+<span class="truncate">Bu Ay</span>
+<input class="invisible w-0" name="leaderboard-time" type="radio" value="Bu Ay"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-primary has-[:checked]:text-white text-zinc-600 dark:text-zinc-400 has-[:checked]:dark:text-white text-sm font-medium leading-normal transition-colors duration-200">
+<span class="truncate">Tüm Zamanlar</span>
+<input class="invisible w-0" name="leaderboard-time" type="radio" value="Tüm Zamanlar"/>
+</label>
+</div>
+</div>
+<main class="flex-grow px-4 pb-32">
+<div class="grid grid-cols-3 gap-2 pt-3">
+<div class="flex flex-col items-center justify-center rounded-lg p-3 text-center bg-gradient-to-b from-zinc-300 to-zinc-400 dark:from-zinc-600 dark:to-zinc-700 mt-6">
+<img class="h-16 w-16 rounded-full border-2 border-white/20 object-cover" data-alt="Profile picture of Sıla Yılmaz" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDr1SCeapep2w3v5BOVm8NiDBmnQQ39V1Ca7hMq0AVTXPGqbzx3-k_ut0ZCcrqx5EIvEO1v-jQYkDWI-hyHCVxDUr_dVfXznr1TqrOwtcFvOwSOgfjp3tNNWdBnjiivZ5h581CGhlHw85brnZ6tbmOOwf1ITFtRKsPF-gL4AyvChgNk15OqrhMz5dwJ12WWL0qgZfRKenl-P2pNTiIkFgwcOghzjfQHnx7Yfvnjm9NlxQahjVtrDasnp5tFGq43qZuBOxUGfg1N7a0"/>
+<h4 class="mt-2 text-sm font-bold text-zinc-800 dark:text-white">Sıla Yılmaz</h4>
+<h2 class="text-xl font-black text-zinc-800 dark:text-white">6,980</h2>
+<span class="material-symbols-outlined text-zinc-800 dark:text-white mt-1 text-2xl">workspace_premium</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-lg p-3 text-center bg-gradient-to-b from-amber-300 to-amber-500 dark:from-amber-400 dark:to-amber-600">
+<img class="h-24 w-24 rounded-full border-4 border-white/30 object-cover" data-alt="Profile picture of Ege Fitness" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcY2I4SVwBZFWmRgIKIXd1WZBzec39wpyL_cQfeoFHk6L6giIazflguT8IbEE8TfQsLTQMAOHklYHJWCyBqhB4u--2CiiXZl96Iqc-ol3o6813gHJqHIHXF932G5TRjsWmyJ8iUg5VuOIJb1uk6BhQkaHT4y0bR625CVoE8p-qMvALbMJFXZwjnhjMz-TNVDC7Fw7Ll7IOBH4YuANEDXJ0gukqR-Px-DgNp6sV3aShYvsUhxArNCBZksuEadfh5x4aDC2dS_wxDX8"/>
+<h4 class="mt-3 text-base font-bold text-zinc-900 dark:text-black">Ege Fitness</h4>
+<h2 class="text-3xl font-black text-zinc-900 dark:text-black">7,210</h2>
+<span class="material-symbols-outlined text-zinc-900 dark:text-black mt-2 text-3xl">workspace_premium</span>
+</div>
+<div class="flex flex-col items-center justify-center rounded-lg p-3 text-center bg-gradient-to-b from-orange-400 to-orange-600 dark:from-orange-600 dark:to-orange-800 mt-6">
+<img class="h-16 w-16 rounded-full border-2 border-white/20 object-cover" data-alt="Profile picture of Berk Can" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjwDwF8fRRznphgZGtIZd4mLmAxMZHN2Yyh5u6Ib92gHuqxyKcz9YaFmowLOLxnOqGuW9rGlzlLoIrYM0AIHxGi7_1BuM0Kd8Hzy6vAO-oYEXoelEZavRPzVVgIxI_QjXoaMq59zq3QG6joqtqcjfPwNcAhw2oMd4NspN-gjqQXGlXv4Gi4AQqpV-NAATbVxu8o5yybHwgNCHoBiluaubCmaPMV1_zh4dNfp1LamQnxAgkHryhez_4ml4iX42Z8RRg_cN0rp7H7cU"/>
+<h4 class="mt-2 text-sm font-bold text-white">Berk Can</h4>
+<h2 class="text-xl font-black text-white">6,550</h2>
+<span class="material-symbols-outlined text-white mt-1 text-2xl">workspace_premium</span>
+</div>
+</div>
+<div class="mt-6 flex flex-col gap-2">
+<div class="flex items-center gap-4 rounded-lg bg-white dark:bg-zinc-800/50 p-3">
+<p class="w-6 text-center text-lg font-bold text-zinc-500 dark:text-zinc-400">4</p>
+<img class="h-12 w-12 rounded-full object-cover" data-alt="Profile picture of Ahmet Veli" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCIu2lTVFi_kck8U4LIfKp8XYkXiYXtoNXnvdQ-tIRp6c7vSaevnEXQ2lmVAQCUb4MpnFNpGt7mU--ZxeKG7doHp5a69_4beFFDfX91ZTw3vp8pqhhBtgj2F1vtsfbrbuiUQ_GVH6yrEg9SkNMBSyo7h9I708THhBlNIzEq4OPyJP4686UlweRJl92q3wfRX4lgpuyjQcJleJ6pO_WOCc-098Tsc2eum_Wv69NVJD9N7j61z7RG8sH7ajTVM3UzBgNuv4BWoQxThs"/>
+<div class="flex-grow">
+<p class="text-zinc-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Ahmet Veli</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal">4,820 Puan</p>
+</div>
+<div class="flex items-center gap-1 text-green-500">
+<span class="material-symbols-outlined text-base">arrow_drop_up</span>
+<span class="text-sm font-semibold">2</span>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-white dark:bg-zinc-800/50 p-3">
+<p class="w-6 text-center text-lg font-bold text-zinc-500 dark:text-zinc-400">5</p>
+<img class="h-12 w-12 rounded-full object-cover" data-alt="Profile picture of Zeynep Kaya" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx7PBf58nn4ZyxdZQNjWWAlELo_QU6Cdf6oLQttUK7UYrhh9Sbl4eHK8evfjas_xtnXoeD3Bcbr0l9rZUUWGyFz-8YcbfboEUib-BoMl0gjHpjCrIdFr9kGk_27g2OwoA1uyLKYiFwZP2yzkQLzFoLWZPEIzlU5YncF41pSRK3d03kCvjabj6S4I4n85CscfVHmXpNNQUANuKZkBiVSt__0i1j5rH_quV2-pDD_aiHT1ccupuqZvz9tj2hCgDioW0_ZTlm41D9cPk"/>
+<div class="flex-grow">
+<p class="text-zinc-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Zeynep Kaya</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal">4,750 Puan</p>
+</div>
+<div class="flex items-center gap-1 text-red-500">
+<span class="material-symbols-outlined text-base">arrow_drop_down</span>
+<span class="text-sm font-semibold">1</span>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-lg bg-white dark:bg-zinc-800/50 p-3">
+<p class="w-6 text-center text-lg font-bold text-zinc-500 dark:text-zinc-400">6</p>
+<img class="h-12 w-12 rounded-full object-cover" data-alt="Profile picture of Can Demir" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlwzI2n--RaMZIlMUGhKw2FiiFfI1N5-FOgjGdXFS56-vV0FhW7a64vJClr16no0BDJ7yVmdPQo8P2Y2eLW7DYIsDWdUFgplKKVNkNo9EXsGBlvUnB_8FS2g5fTMrMxxTtVufCnBB-e7PNhATXOOG_casm3gwkaMl7HVOnuAux1QPu2AWs-VaL4yl1WTlyqQk2nYH01A88rHqhFbZzPkiA8_jchuaYKogeLEyP1_ST15_xwg72HzC3JwSfpCaIZf644m_etzVkPWw"/>
+<div class="flex-grow">
+<p class="text-zinc-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Can Demir</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal">4,690 Puan</p>
+</div>
+<div class="flex items-center gap-1 text-green-500">
+<span class="material-symbols-outlined text-base">arrow_drop_up</span>
+<span class="text-sm font-semibold">5</span>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="rounded-lg bg-primary p-3">
+<p class="text-xs font-bold uppercase text-white mb-1">Senin Sıran</p>
+<div class="flex items-center gap-4">
+<p class="w-6 text-center text-lg font-bold text-white">24</p>
+<img class="h-12 w-12 rounded-full object-cover border-2 border-white/50" data-alt="Your profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe-iJRa5dZDlZMVt9dCrLttF22TVHlkBVnJgheiYAF1a3ag5siXfJTH79UzMzzKSGilRViHEtpDFQoAOsV0PW18W4PHFGJjlybvQ0C9R230i_HlPcm6T5K9HY7-3RrK9FGp8HTMs7Z9rEWbgHL80S9M0uVQrwha_viXASv8Ao0p_VAAqhUACw3GTJuz0dFx-6rGcJZap6cYBk5gc3jDrsoF8eA1DNaRpzQg_ReKwfAus1y_e9awp521UHTwUrGvvbMSM0Di9ISuRA"/>
+<div class="flex-grow">
+<p class="text-white text-base font-medium leading-normal line-clamp-1">Sen</p>
+<p class="text-white/80 text-sm font-normal leading-normal">2,105 Puan</p>
+</div>
+<div class="flex items-center gap-1 text-white">
+<span class="material-symbols-outlined text-base">arrow_drop_up</span>
+<span class="text-sm font-semibold">3</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Yeni Spor Kategorisi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#181311", 
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<button class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center -ml-12">Yeni Spor Kategorisi</h2>
+</div>
+<main class="flex-grow px-4 pb-28">
+<!-- Category Name Text Field -->
+<div class="py-3">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-slate-600 dark:text-white text-base font-medium leading-normal pb-2">Kategori Adı</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-300 dark:border-[#55413a] bg-white dark:bg-[#271e1b] h-14 placeholder:text-slate-400 dark:placeholder:text-[#bba39b] p-[15px] text-base font-normal leading-normal" placeholder="Kategori adını girin" value=""/>
+</label>
+</div>
+<!-- Section Header for Icon Selection -->
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pt-4 pb-2">İkon Seç</h3>
+<!-- Icon Grid -->
+<div class="grid grid-cols-4 gap-4">
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] ring-2 ring-primary cursor-pointer">
+<span class="material-symbols-outlined text-primary text-4xl">fitness_center</span>
+</div>
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] cursor-pointer">
+<span class="material-symbols-outlined text-slate-500 dark:text-white text-4xl">directions_run</span>
+</div>
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] cursor-pointer">
+<span class="material-symbols-outlined text-slate-500 dark:text-white text-4xl">self_improvement</span>
+</div>
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] cursor-pointer">
+<span class="material-symbols-outlined text-slate-500 dark:text-white text-4xl">directions_bike</span>
+</div>
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] cursor-pointer">
+<span class="material-symbols-outlined text-slate-500 dark:text-white text-4xl">pool</span>
+</div>
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] cursor-pointer">
+<span class="material-symbols-outlined text-slate-500 dark:text-white text-4xl">sports_soccer</span>
+</div>
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] cursor-pointer">
+<span class="material-symbols-outlined text-slate-500 dark:text-white text-4xl">sports_basketball</span>
+</div>
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] cursor-pointer">
+<span class="material-symbols-outlined text-slate-500 dark:text-white text-4xl">sports_tennis</span>
+</div>
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] cursor-pointer">
+<span class="material-symbols-outlined text-slate-500 dark:text-white text-4xl">hiking</span>
+</div>
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] cursor-pointer">
+<span class="material-symbols-outlined text-slate-500 dark:text-white text-4xl">skateboarding</span>
+</div>
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] cursor-pointer">
+<span class="material-symbols-outlined text-slate-500 dark:text-white text-4xl">sports_mma</span>
+</div>
+<div class="flex flex-col items-center justify-center aspect-square rounded bg-slate-200 dark:bg-[#271e1b] cursor-pointer">
+<span class="material-symbols-outlined text-slate-500 dark:text-white text-4xl">sports_esports</span>
+</div>
+</div>
+<!-- Description Text Area -->
+<div class="py-3 mt-4">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-slate-600 dark:text-white text-base font-medium leading-normal pb-2">Açıklama (İsteğe Bağlı)</p>
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-slate-300 dark:border-[#55413a] bg-white dark:bg-[#271e1b] min-h-36 placeholder:text-slate-400 dark:placeholder:text-[#bba39b] p-[15px] text-base font-normal leading-normal" placeholder="Açıklama girin"></textarea>
+</label>
+</div>
+</main>
+<!-- Fixed Bottom CTA Button -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background-light dark:from-background-dark to-transparent">
+<button class="w-full h-14 bg-primary text-white font-bold rounded flex items-center justify-center text-lg">Kategori Oluştur</button>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fitness App Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ff6933",
+            "background-light": "#f8f6f5",
+            "background-dark": "#23140f",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body>
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark font-display group/design-root overflow-x-hidden">
+<header class="flex shrink-0 items-center justify-between p-4 pb-2">
+<div class="flex size-12 shrink-0 items-center justify-start"></div>
+<div class="flex w-12 items-center justify-end">
+<p class="text-slate-500 dark:text-slate-400 text-base font-bold leading-normal tracking-tight shrink-0">Skip</p>
+</div>
+</header>
+<main class="flex w-full flex-col flex-grow items-center justify-center px-4">
+<div class="w-full max-w-sm">
+<div class="w-full gap-1 overflow-hidden bg-transparent aspect-[1/1] flex">
+<div class="w-full bg-center bg-no-repeat bg-contain aspect-auto flex-1" data-alt="Illustration of a fitness coach encouraging a person who is working out." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCi1G76LKgQR3-WDq89pUg8Q05W6qXyIFckYmNZ5zVC2gPce8U7Tu6P1x66jCX_SZmr3I99iDctCbonDRcTkk-mPPgIwhk81u_Ieg6XLVlfW9nsq_732JffCQnfMXtUFMk3jfxT3e2yJepKzNuJwfttEJQZAVESLXJ5H6g7OsH_kEsYxsOyJNNkpXNc1uO81Yw4AHn9KUK0o2Ay-rEhXsxVONZGiHjMPfoa2utKo1SPQvnACwXSGksCgSGq3N59_uCgI_VU1yY6fns");'></div>
+</div>
+</div>
+</main>
+<footer class="flex flex-col items-center justify-end gap-4 p-6 shrink-0">
+<div class="flex w-full flex-row items-center justify-center gap-3 py-5">
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+<div class="h-2 w-2 rounded-full bg-primary"></div>
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+</div>
+<h1 class="text-slate-900 dark:text-white tracking-tight text-[32px] font-bold leading-tight text-center">Personalized Coaching at Your Fingertips</h1>
+<p class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal text-center max-w-sm">
+        Our certified coaches will create a plan tailored to your goals and support you every step of the way.
+      </p>
+<button class="flex items-center justify-center gap-2 rounded-xl bg-primary px-6 py-4 text-center text-lg font-bold text-white shadow-sm w-full mt-4">
+        İleri
+      </button>
+</footer>
+</div>
+</body></html>

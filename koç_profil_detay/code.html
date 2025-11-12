@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Coach Profile Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col text-[#181311] dark:text-white group/design-root overflow-x-hidden">
+<div class="flex-grow pb-32">
+<!-- Header Module -->
+<div class="relative">
+<!-- HeaderImage (Cover Photo) -->
+<div class="@container">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden min-h-[160px] md:min-h-[200px]" data-alt="Coach working out in a modern gym" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvU40nqO2Rd3zoV4-42OdFH2BIfi3PyyS06-kcapZ5TfA6_BjUJvscLk_eyNa5EFgI6jbGF0-Pwd1fA7J3gj-dZ5M_HLoA4cm7SlH5iyV3JKIaQJkBuLo_0TsJU-j0HkqtE3EFyhDpueFmtj_qAa8g9-NOYov55LIfl-HXEJXzwsYanyVqBgO4GT6_93teL8U9LhNAO4tq6pc1K9QP5fIBT1KKy7nWI-LExPQN-fnXKxL8qNI6mB4rHBEIwi94_g37KN0fBujy9ms");'></div>
+</div>
+<!-- ProfileHeader (Avatar & Name) -->
+<div class="flex p-4 @container -mt-16">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32 border-4 border-background-dark" data-alt="Portrait of Aylin Yılmaz" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD4xotXwMr0wL63wSXP2H7kjYgs86bj8l2s_Z6E5_fBibUNuWQZ813a-ZNVmVVtgjoCsM0bmIDnm1Gf-QRHM3sMPTMdAO0lqB3qiqxpiSOL7ZhHx6xvkBzAFur_VaDatGVIM_dl7lMg7J6vqFpWtE6Hbp9o-7flwxwA_UY5r8uOcO2bcYbN5eJJ-LLuqsCFtPfdWSEwdTf3XGPh853zKZKgWPpM2zFLPtOWbrl953ZmLyxYCqX7uQKBLziee7Js4yeXHdAue5hvgZc");'></div>
+<div class="flex flex-col items-center justify-center">
+<div class="flex items-center gap-2">
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] text-center">Aylin Yılmaz</h2>
+<span class="material-symbols-outlined text-[#facc15] text-xl">verified</span>
+</div>
+<p class="text-[#bba39b] text-base font-normal leading-normal text-center">Fitness &amp; Wellness Coach</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bio Section -->
+<div class="px-4">
+<p class="text-zinc-800 dark:text-zinc-300 text-base font-normal leading-normal">
+                    A dedicated and certified personal trainer with over 5 years of experience in helping clients achieve their fitness goals. Specializing in functional training...
+                </p>
+<p class="text-primary text-sm font-medium leading-normal pt-1 underline">Read More</p>
+</div>
+<!-- ProfileStats (Social Proof Bar) -->
+<div class="flex flex-wrap gap-3 px-4 py-4">
+<div class="flex min-w-[100px] flex-1 basis-[fit-content] flex-col gap-1 rounded-lg bg-white/5 border border-white/10 p-3 items-center text-center">
+<p class="text-white tracking-light text-2xl font-bold leading-tight">240</p>
+<div class="flex items-center gap-2">
+<p class="text-[#bba39b] text-sm font-normal leading-normal">aktif sporcu</p>
+</div>
+</div>
+<div class="flex min-w-[100px] flex-1 basis-[fit-content] flex-col gap-1 rounded-lg bg-white/5 border border-white/10 p-3 items-center text-center">
+<p class="text-white tracking-light text-2xl font-bold leading-tight">5 yıl</p>
+<div class="flex items-center gap-2">
+<p class="text-[#bba39b] text-sm font-normal leading-normal">deneyim</p>
+</div>
+</div>
+<div class="flex min-w-[100px] flex-1 basis-[fit-content] flex-col gap-1 rounded-lg bg-white/5 border border-white/10 p-3 items-center text-center">
+<p class="text-white tracking-light text-2xl font-bold leading-tight flex items-center gap-1">
+<span class="material-symbols-outlined text-[#facc15] text-xl">star</span>4.9
+                    </p>
+<div class="flex items-center gap-2">
+<p class="text-[#bba39b] text-sm font-normal leading-normal">340 yorum</p>
+</div>
+</div>
+</div>
+<!-- Tab Navigation -->
+<div class="px-4 border-b border-white/10">
+<div class="flex space-x-4">
+<button class="flex-1 py-3 text-center text-primary font-semibold border-b-2 border-primary">Hakkında</button>
+<button class="flex-1 py-3 text-center text-[#bba39b] font-medium">Programlar</button>
+<button class="flex-1 py-3 text-center text-[#bba39b] font-medium">Yorumlar</button>
+<button class="flex-1 py-3 text-center text-[#bba39b] font-medium">Galeri</button>
+</div>
+</div>
+<!-- Tab Content: Hakkında -->
+<div class="px-4 py-6 space-y-8">
+<!-- Specializations -->
+<div class="space-y-3">
+<h3 class="text-lg font-bold text-white">Uzmanlık Alanları</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 text-sm rounded-full bg-primary/20 text-primary">Kilo Verme</span>
+<span class="px-3 py-1 text-sm rounded-full bg-primary/20 text-primary">Kas Kazanımı</span>
+<span class="px-3 py-1 text-sm rounded-full bg-primary/20 text-primary">HIIT</span>
+<span class="px-3 py-1 text-sm rounded-full bg-primary/20 text-primary">Yoga</span>
+<span class="px-3 py-1 text-sm rounded-full bg-primary/20 text-primary">Fonksiyonel Antrenman</span>
+</div>
+</div>
+<!-- Certifications -->
+<div class="space-y-4">
+<h3 class="text-lg font-bold text-white">Sertifikalar</h3>
+<div class="space-y-3">
+<div class="flex items-center gap-4 p-3 rounded-lg bg-white/5">
+<img class="h-10 w-10 rounded-full bg-gray-700" data-alt="NASM logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCF6rqq_PoM7da_8mVEKM2ZB7cdTgzscPNf3LNV-n8EeajYJ9Uf_xTKCTRbzTROWXQG9JHlsCcErSwHwoUp8Axx-DRyPPtDUq6WVfFhlq5kMmvj04KFaFO7PbKHIBO8U2qQ8WdUCc0Fu4w1KrvUna4Ow2JnPjzJx7_nqIwkNFIfCSH85tlXhlV0lsLSvWfA7RIaaaKvc5gS58SJAxOjsnrurXOnVKYt5ja_EHKSEvBatzR9I-5qdK0cCzGwIYfsxDiTfpBHOXpxTdk"/>
+<div>
+<p class="font-semibold text-white">NASM Certified Personal Trainer</p>
+<p class="text-sm text-[#bba39b]">National Academy of Sports Medicine</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-3 rounded-lg bg-white/5">
+<img class="h-10 w-10 rounded-full bg-gray-700" data-alt="ACE logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFSy028e0V33inKUGdwlwnagtMNpSnLn3s7D-pPyqbBS9bnc6zwC30QC4lZ7QkRX_4pi1O1lSCOGM-QuZi-Z1LpP8RdSk0v27uB9oB7fqJRk0F6PwwLQ-3Xdu_myG1TwJNCQ6NQN4L5ArSBfPQaEDdoxLhWgM2oVVNzkB6O-x-8V2zYLdHbsEpVErREqMLfcyA6D0vNvL7oMK67am3mFr-cvgFSR_JmIxx0I2zONy4kGhtGMV-kyR-r9k6jm-_WZuQN1nrrO84hDY"/>
+<div>
+<p class="font-semibold text-white">ACE Group Fitness Instructor</p>
+<p class="text-sm text-[#bba39b]">American Council on Exercise</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Success Stories -->
+<div class="space-y-4">
+<h3 class="text-lg font-bold text-white">Başarı Hikayeleri</h3>
+<div class="grid grid-cols-1 @[480px]:grid-cols-2 gap-4">
+<div class="rounded-lg overflow-hidden bg-white/5">
+<img class="w-full h-40 object-cover" data-alt="Before and after weight loss transformation of a female client" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqmfhaJoe2d-XWEQWoLy9FbHQyrzFo_b5vbkPfpxi_o74KyuNFBMLIXFNM65kWacTSBjoxQkMQ3cgmdt0okitYnuVEsmILx2jqxSxhx-UOtDgE1CwJmltS9VMGQCxDrsefX_fwTpgAuDGVgLxf-JwCIZTqL_klPQlLN_xAulOe2LLsex5p64Yia1xC0ik3V1rjdGXCAhl6N8LILzCjLElfuSD-P5lGKP-vHewKG-2aR_Uv75pUQ4SY3nqrT7ixvcJ5swyhusd6Igk"/>
+<div class="p-3">
+<p class="font-semibold text-white">Elif K. - 15kg Kayıp</p>
+<p class="text-sm text-[#bba39b]">"Aylin ile 6 ayda hayatım değişti!"</p>
+</div>
+</div>
+<div class="rounded-lg overflow-hidden bg-white/5">
+<img class="w-full h-40 object-cover" data-alt="Before and after muscle gain transformation of a male client" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAARWOf3iFz85cvlgPWM2ErynV1IXETIKIcuM_hVgquG_job-4zaJhnDfbx22_1IjWXi8o_xzeADmmQXtUEKTec1pjWXTyra5KPtc1H09E_Qjh7ezOeTXaarDrNvaHb6UMX_BTMFHXPkHH-gFxeUS3azRSPJ3iY7xtfx_2SpJQtnQxkIE8x1TRPVVtcCvAjr8aSmYMwkQdmQ7HZGlqnld9tdrH7uqGobyVCWJfgcnnnCIr6L2H4tyI-Yi_V0m5MEX6tb30nfmKupak"/>
+<div class="p-3">
+<p class="font-semibold text-white">Can T. - Kas Kazanımı</p>
+<p class="text-sm text-[#bba39b]">"Hedeflerime ulaşmamı sağladı."</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Footer CTA -->
+<div class="fixed bottom-0 left-0 w-full bg-background-dark/80 backdrop-blur-sm p-4 border-t border-white/10">
+<div class="max-w-md mx-auto">
+<p class="text-center text-sm text-[#bba39b] mb-2">Aylık 99₺'den başlayan fiyatlarla</p>
+<button class="w-full bg-primary text-white font-bold py-3 px-6 rounded-lg text-lg">
+                    Başvur
+                </button>
+</div>
+</div>
+</div>
+</body></html>

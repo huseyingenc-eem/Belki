@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Coach Home Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+              "vibrant-blue": "#4A90E2",
+              "midnight-blue": "#2C3E50",
+              "turquoise-green": "#50E3C2",
+              "vibrant-orange": "#F5A623",
+              "neutral-bg": "#F4F7F9",
+              "text-secondary": "#7F8C8D",
+              "text-primary": "#34495E",
+              "status-green": "#2ECC71",
+              "status-red": "#E74C3C"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-primary dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Coach Ege's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA09fGDS22jL33AFHiC31rJ8bEe6qB8ndNczYwTE0QsXF43JRLVhOitVrM2cxYdMsuAwzMa6wRURXTQrhuoxF2IhCFhnqP1CgoGTje6PETDUo6Ja7Qu_nSTJ3R5msDVgMuNetvgwjSpKto8ln8TqJe27u9jiD0pXXzzITiceIpOxJykhNDKcRjvizhKAtARX1TugVibNYb0QXDF3jVxHGC9KXSnzq1lPojoTojEFzXSgUnKlyOzn5AVpT--xKCTni8FbzM6c5BOTIc");'></div>
+</div>
+<h1 class="text-text-primary dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1">Merhaba, Koç Ege 👋</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-text-primary dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+<div class="flex-1 pb-24">
+<!-- Athlete Overview Carousel -->
+<div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch p-4 gap-4">
+<div class="flex h-full flex-1 flex-col gap-3 text-center rounded-xl bg-white dark:bg-midnight-blue/40 shadow-sm min-w-[160px] p-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-24" data-alt="Profile picture of Ayşe Yılmaz" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBsElZIuRHmSA8-m2EMJ7PKkhY_4hAwcEfheqzDcJy_8kjGrOPqYtG11JaKEPEMZPLUq02HbiNz_mGP2ldGQX54WxBJnXORR_F4UVLdFp1sFkUyjdRG_wy39xOfm7LF428UmHtS5jWXW9fmothSX8j3e8L3e34B26_mHjmfZAy6StPmDzlGv3CyE0w-QRP_W7ghv9SFB0RX8E2Y2Bll0GZTe-wyeswDUPOoFJC6bMZikHv2cgcu-64bDmR7xVtJ9Psl7ALChzzLMUs");'></div>
+<div class="flex flex-col flex-1 justify-between gap-3 text-center">
+<div>
+<p class="text-text-primary dark:text-white text-base font-semibold leading-normal">Ayşe Yılmaz</p>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Kilo: ↓1.5kg</p>
+</div>
+<button class="flex items-center justify-center text-vibrant-blue dark:text-turquoise-green font-semibold text-sm">
+<span>Detaylar</span>
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-3 text-center rounded-xl bg-white dark:bg-midnight-blue/40 shadow-sm min-w-[160px] p-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-24" data-alt="Profile picture of Can Öztürk" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAgREB8tdCQpHOC9BMnVWgmn6ePtoifnDkJfJXret358yjc1OhZYnehUn8hATwz6vCACLlXizN1EJz6Gi__tn21AU2ahJTSA7hOgVV_xTKsM8V4_digDEc5w4k6aqtpSVhUy8D3d9Wv3ny5fTjudjQzuB_Mrg7GeKOEVZmyJ04K1KTcSP0Q8MvP9JpX28WQpugA1kApQ9gfU5WxQ2L5rsxAEaOGgLmho5HlKQGtow-gpAZ9tQmB_vycsRdG-aJ71Py73jwGpc-8XkE");'></div>
+<div class="flex flex-col flex-1 justify-between gap-3 text-center">
+<div>
+<p class="text-text-primary dark:text-white text-base font-semibold leading-normal">Can Öztürk</p>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Bench Press: ↑5kg</p>
+</div>
+<button class="flex items-center justify-center text-vibrant-blue dark:text-turquoise-green font-semibold text-sm">
+<span>Detaylar</span>
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-3 text-center rounded-xl bg-white dark:bg-midnight-blue/40 shadow-sm min-w-[160px] p-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full flex flex-col self-center w-24" data-alt="Profile picture of Elif Kaya" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvYruXlRUjYa2ZLH_Xl7Ro9W_J6KSzIlAUfUFKuVDgMhMAbP4OaZhckuCsGM7rDC_nqC0DiEFayIrSLVYm-sTSTIvlrcld9aeuRnQu8DMEhdtrFFPhrorpFo1A5ajdxM7khMZgey__KFCPF0KZdsgc2N0XZUKu_AYNKqtGzLp9oRjF1cdY1wromKaoZYb3SUqkk_VBrak-TmB4chPCS6W9YIFEIElFYSdIIo75K_a2ONQM_Piizk0MrQyzpn_uSr78Mwh5mf_6dBc");'></div>
+<div class="flex flex-col flex-1 justify-between gap-3 text-center">
+<div>
+<p class="text-text-primary dark:text-white text-base font-semibold leading-normal">Elif Kaya</p>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Koşu: ↑2km</p>
+</div>
+<button class="flex items-center justify-center text-vibrant-blue dark:text-turquoise-green font-semibold text-sm">
+<span>Detaylar</span>
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Access Buttons -->
+<div class="px-4 pt-4">
+<div class="grid grid-cols-2 gap-3">
+<button class="flex flex-col items-center justify-center gap-2 rounded-xl bg-white dark:bg-midnight-blue/40 p-4 text-center text-sm font-semibold text-text-primary dark:text-white shadow-sm h-24">
+<span class="material-symbols-outlined text-vibrant-blue dark:text-turquoise-green text-3xl">add_task</span>
+<span>Yeni Antrenman Ata</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 rounded-xl bg-white dark:bg-midnight-blue/40 p-4 text-center text-sm font-semibold text-text-primary dark:text-white shadow-sm h-24">
+<span class="material-symbols-outlined text-vibrant-blue dark:text-turquoise-green text-3xl">restaurant_menu</span>
+<span>Yeni Diyet Ata</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 rounded-xl bg-white dark:bg-midnight-blue/40 p-4 text-center text-sm font-semibold text-text-primary dark:text-white shadow-sm h-24">
+<span class="material-symbols-outlined text-vibrant-blue dark:text-turquoise-green text-3xl">straighten</span>
+<span>Ölçü İste</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 rounded-xl bg-white dark:bg-midnight-blue/40 p-4 text-center text-sm font-semibold text-text-primary dark:text-white shadow-sm h-24">
+<span class="material-symbols-outlined text-vibrant-blue dark:text-turquoise-green text-3xl">chat_bubble</span>
+<span>Mesajlar</span>
+</button>
+</div>
+</div>
+<!-- Pending Requests Section -->
+<div class="px-4">
+<h2 class="text-text-primary dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] pt-8 pb-3">Bekleyen İstekler</h2>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-4 bg-white dark:bg-midnight-blue/40 p-3 rounded-xl shadow-sm">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="Profile picture of Mert Demir" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBGKHWc8bc886DV6zch4M2komBnSc1KHzH8-vazPIDInvggdSa8qwJA55Niic9IcSdd-w6YMhRxQShEr75kNOkiPAzyNKgchwHe4AQnXuoaZ99Ts3Gm2WRihjUcBJYBKRFUPXm9fulVss32kbbkxf5j5mx16v-iIBs6VpQfY2eu9sUsTKhclNtGnPFgxB2V0ydfQMXrEPPrYvt_O1CWNgjXpOd9kQQKwnU4zpvynZ_JSJFPQg9stgNFrBkZMKeyS5VNj1zst2uiXyc");'></div>
+<div class="flex-1 flex flex-col justify-center">
+<p class="text-text-primary dark:text-white text-base font-semibold leading-normal line-clamp-1">Mert Demir - Yeni Ölçüm</p>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Bugün 09:41'de gönderildi</p>
+</div>
+<button class="flex items-center justify-center rounded-lg h-9 px-4 bg-vibrant-blue dark:bg-turquoise-green text-white dark:text-midnight-blue text-sm font-bold">
+<span class="truncate">İncele</span>
+</button>
+</div>
+<div class="flex items-center gap-4 bg-white dark:bg-midnight-blue/40 p-3 rounded-xl shadow-sm">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12" data-alt="Profile picture of Zeynep Aksoy" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDXM46CvNbf0elHzQpfz3XF3C__vas6nmHRLC6vPokJTI6oH6V2r6DvoZclD4AnbtJxhFa6vHRL8Xba4NEatot_G9gt_R3gwWQtfJZbv81ZBkH877GjAI2IFkBplLQC1jjCCTaIPHY8-35_GeA7TAnpP7v8JVHYsYspbCBd5EtFl4e__A70cRlbQ-is83XhbOHPmhtkub8FYJstQBWOKmE3-_1DEeq4UpOp9lRyHq38AvHqdMnnOvNd6jOu3h98vIwjOtk8_2gYGVY");'></div>
+<div class="flex-1 flex flex-col justify-center">
+<p class="text-text-primary dark:text-white text-base font-semibold leading-normal line-clamp-1">Zeynep Aksoy - Antrenman Onayı</p>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Dün 18:20'de gönderildi</p>
+</div>
+<div class="flex gap-2">
+<button class="flex items-center justify-center rounded-lg h-9 w-9 bg-status-red/20 dark:bg-status-red/30 text-status-red">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-9 w-9 bg-status-green/20 dark:bg-status-green/30 text-status-green">
+<span class="material-symbols-outlined text-xl">check</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Upcoming Workouts Section -->
+<div class="px-4">
+<h2 class="text-text-primary dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] pt-8 pb-3">Yaklaşan Antrenmanlar</h2>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-4 bg-white dark:bg-midnight-blue/40 p-4 rounded-xl shadow-sm">
+<div class="flex flex-col items-center justify-center w-12 text-center">
+<span class="text-sm font-semibold text-vibrant-orange">BUGÜN</span>
+<span class="text-xl font-bold text-text-primary dark:text-white">14:00</span>
+</div>
+<div class="border-l border-gray-200 dark:border-gray-600 h-10"></div>
+<div class="flex-1 flex flex-col justify-center">
+<p class="text-text-primary dark:text-white text-base font-semibold leading-normal line-clamp-1">Göğüs &amp; Biceps Günü</p>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Can Öztürk ile</p>
+</div>
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-400">chevron_right</span>
+</div>
+<div class="flex items-center gap-4 bg-white dark:bg-midnight-blue/40 p-4 rounded-xl shadow-sm">
+<div class="flex flex-col items-center justify-center w-12 text-center">
+<span class="text-sm font-semibold text-text-secondary dark:text-gray-400">YARIN</span>
+<span class="text-xl font-bold text-text-primary dark:text-white">11:30</span>
+</div>
+<div class="border-l border-gray-200 dark:border-gray-600 h-10"></div>
+<div class="flex-1 flex flex-col justify-center">
+<p class="text-text-primary dark:text-white text-base font-semibold leading-normal line-clamp-1">HIIT Kardiyo</p>
+<p class="text-text-secondary dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Ayşe Yılmaz ile</p>
+</div>
+<span class="material-symbols-outlined text-text-secondary dark:text-gray-400">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Performance Summary -->
+<div class="px-4">
+<h2 class="text-text-primary dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] pt-8 pb-3">Performans Özeti</h2>
+<div class="bg-white dark:bg-midnight-blue/40 p-4 rounded-xl shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="text-base font-semibold text-text-primary dark:text-white">Sporcu Uyumu</p>
+<p class="text-sm text-text-secondary dark:text-gray-400">Son 30 gün</p>
+</div>
+<div class="flex items-center gap-1 text-status-green">
+<span class="material-symbols-outlined text-lg">arrow_upward</span>
+<span class="font-bold">5%</span>
+</div>
+</div>
+<div class="h-40 w-full rounded-lg bg-gray-100 dark:bg-midnight-blue/60 flex items-center justify-center text-text-secondary dark:text-gray-400">
+<p class="text-sm">[Bar Chart Placeholder]</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 left-0 right-0 h-20 bg-white/80 dark:bg-midnight-blue/80 backdrop-blur-sm border-t border-gray-200 dark:border-gray-700 flex justify-around items-center">
+<button class="flex flex-col items-center gap-1 text-vibrant-blue dark:text-turquoise-green">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-xs font-bold">Anasayfa</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-text-secondary dark:text-gray-400">
+<span class="material-symbols-outlined">groups</span>
+<span class="text-xs font-medium">Sporcular</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-text-secondary dark:text-gray-400">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-xs font-medium">Takvim</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-text-secondary dark:text-gray-400">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profil</span>
+</button>
+</div>
+</div>
+</body></html>

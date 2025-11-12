@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fitness App Notifications</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-zinc-200 dark:bg-zinc-900 font-display">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-center p-4 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCBjiVrnCoJ-rAlHrvk-EeekE7ioMWdkU7paMuXyeXJn5U5ZEOrhi3DohtkghFFJg78wHlX-pJHClGt3jBcCZ1WS_ZJ_j3CZ3_m_ynJ011QyAF3z65q2em8yMRcTwEc2WcPLS3d9SQWAAp9dFtJlx4R12eErOHUAepaGwdbUIomqSI-ka5r5Uh_bWFtKHybqR9ZQygaLiDRvl7n1HynM9JXzwpGyq3vPE6hpXT5svh7GfqU-joTQ5v9z3tp7awEkoQce2Nx4WBNq2M');">
+<!-- Overlay for better readability -->
+<div class="absolute inset-0 bg-black/30"></div>
+<div class="relative w-full max-w-md space-y-6">
+<!-- Notification 1: Goal Achieved (with Action Buttons) -->
+<div class="w-full overflow-hidden rounded-xl bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-sm shadow-xl">
+<!-- ListItem Component -->
+<div class="flex items-start gap-4 p-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-10 w-10 mt-1 flex-shrink-0" data-alt="Fitness app icon, an orange abstract shape" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDEO5lI4ogHENkB4og2h5r5ybF5Y-g8nlnbtrt-rHT6Uk_xXH9-zSOqJakQOhUscCEY9KbztS9DQNBkqmATnLj7rTRuWBex2Q0GL0gumn7kpjCwcgPs1tynAmYJ4F3G6VylMGlnNLnYYxygbcq5FKIhtrSja5NKWpNpoac5DambjfpnARr8FqEs0qQjqFhdsYpAf6irw8EwruADr3N_pC2Gg6CQB3lB9TzijWSR2NUtEUTrXHMoQno3wJAw5BXdtHgM1mh1ZcGnC6w");'></div>
+<div class="flex flex-col justify-center flex-grow">
+<p class="text-zinc-900 dark:text-white text-base font-semibold leading-tight">Daily Goal Achieved!</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal mt-0.5">You've hit your 10,000 step goal for today. Great job!</p>
+</div>
+<div class="shrink-0"><p class="text-zinc-500 dark:text-zinc-400 text-xs font-normal leading-normal">Now</p></div>
+</div>
+<!-- ButtonGroup Component -->
+<div class="flex flex-1 gap-3 px-4 pb-4 justify-end">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-9 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-wide">
+<span class="truncate">Görüntüle</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-9 px-4 bg-zinc-200 dark:bg-zinc-700 text-zinc-800 dark:text-white text-sm font-bold leading-normal tracking-wide">
+<span class="truncate">Kapat</span>
+</button>
+</div>
+</div>
+<!-- Notification 2: Workout Reminder (without buttons) -->
+<div class="w-full overflow-hidden rounded-xl bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-sm shadow-xl">
+<!-- ListItem Component -->
+<div class="flex items-start gap-4 p-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-10 w-10 mt-1 flex-shrink-0" data-alt="Fitness app icon, an orange abstract shape" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWV6vmNMcuuXZ20j_wJb62TEwZr8C7SkXpvCjBbMQam2-f9k-SNdLODyd1dMlt1U0ag2ROxl6TAlHpdoosRcd_6BnfzIU8TVt_NG95lRgV9675HpzcoMJ_P_ulfiBtYt-jZMLsZ4si7_i1m10KY8k8IJV3mAfrQrcXW6ASKpd3jDAAsolm3AjidA6YQ-O4rToSv0i6oVKM3Z4Ewml_11sJDMsuho0YISdaarEqGrzK85RRTLt65ooEkRiqQx7Xogd61e4mnn7AVXw");'></div>
+<div class="flex flex-col justify-center flex-grow">
+<p class="text-zinc-900 dark:text-white text-base font-semibold leading-tight">Time for your workout!</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal mt-0.5">Your scheduled 'Full Body Strength' session is about to begin.</p>
+</div>
+<div class="shrink-0"><p class="text-zinc-500 dark:text-zinc-400 text-xs font-normal leading-normal">5m ago</p></div>
+</div>
+</div>
+<!-- Notification 3: Social Notification -->
+<div class="w-full overflow-hidden rounded-xl bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-sm shadow-xl">
+<!-- ListItem Component -->
+<div class="flex items-start gap-4 p-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-10 w-10 mt-1 flex-shrink-0" data-alt="Friend's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCRMfdWTxq0Fv-SYJ2T5fwKYwVGqmXucU5L1BhA8MOv9O_uTL_huSMbbL1dIrHd5vWwRj37V6O2NAipa46qCUCppxcNfPUAwM6MLwp916tzEqrmQoqyNj9JavujJSjMSRJ9sURc1LU_l9g00NvUECMdQBQFkemAWIozzd5kJbthGjF-Y_MSMAecCCZDIw-CkrAD26bogtMHkm4hOS2wn35S6wnNl_tqToJQgD_RLdaOrbObk01NlveDZXxxqZI0jQ1DmJJWDMk4pTQ");'></div>
+<div class="flex flex-col justify-center flex-grow">
+<p class="text-zinc-900 dark:text-white text-base font-semibold leading-tight">New Challenge Invite</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal mt-0.5">Alex Smith has invited you to the 'Weekend Warrior' challenge.</p>
+</div>
+<div class="shrink-0"><p class="text-zinc-500 dark:text-zinc-400 text-xs font-normal leading-normal">1h ago</p></div>
+</div>
+<!-- ButtonGroup Component -->
+<div class="flex flex-1 gap-3 px-4 pb-4 justify-end">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-9 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-wide">
+<span class="truncate">Join</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-9 px-4 bg-zinc-200 dark:bg-zinc-700 text-zinc-800 dark:text-white text-sm font-bold leading-normal tracking-wide">
+<span class="truncate">Decline</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

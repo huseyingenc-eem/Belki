@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Öğün Bölümleri</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-white/10">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-zinc-900 dark:text-white">arrow_back</span>
+</div>
+<h2 class="text-zinc-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Öğün Bölümleri</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-zinc-900 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">calendar_today</span>
+</button>
+</div>
+</div>
+<!-- Date Display -->
+<div class="px-4 pt-4 pb-2">
+<p class="text-sm font-medium text-zinc-600 dark:text-zinc-400">Today, 24 October</p>
+</div>
+<div class="flex flex-col p-4 pt-2 gap-4">
+<!-- Breakfast Section (with items) -->
+<details class="flex flex-col rounded-xl border border-zinc-200 dark:border-zinc-800 bg-background-light dark:bg-background-dark group" open="">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">coffee</span>
+<div>
+<p class="text-zinc-900 dark:text-white text-base font-bold leading-tight">Kahvaltı</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-xs font-normal">Hedef: 450 kcal / <span class="text-amber-500">387 kcal</span></p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex size-9 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+<span class="material-symbols-outlined text-zinc-900 dark:text-white group-open:rotate-180 transition-transform duration-200">expand_less</span>
+</div>
+</summary>
+<div class="flex flex-col gap-2 px-4 pb-4">
+<!-- Meal Item Card 1 -->
+<div class="flex items-center gap-4 rounded-lg bg-zinc-100 dark:bg-zinc-900/50 p-3">
+<img class="size-12 rounded-md object-cover" data-alt="Two boiled eggs in a small bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPu93oEXk2BS06EAbIcJCZzUggH_Tx4I6UT4JUT99ZbIgspIibMrD75ceeGVCW2KRWSn4cUBbyujWKJAbLhvJifZY8Jgh2Gjqjuc1P7NdqaPLjK2fw3jb_FoJB82o1FsaCjc2gRy-K6rWlg8HwbOgHZd-wjoBUlZVeYnFyhOp3Itd9qeXA3OxnJT4PuWhlHCrN__oIHJ6PvyREVza1nVBVRxHr2CG19TsnN0oP26UbIzoX8gGWcRpnwZaEwJkaOhjeUbPGO5hlcwM"/>
+<div class="flex-grow">
+<p class="text-zinc-900 dark:text-white text-sm font-medium">Haşlanmış Yumurta</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs">2 adet, orta</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs">K: 1g • P: 13g • Y: 11g</p>
+</div>
+<p class="text-zinc-900 dark:text-white text-sm font-medium">156 kcal</p>
+</div>
+<!-- Meal Item Card 2 -->
+<div class="flex items-center gap-4 rounded-lg bg-zinc-100 dark:bg-zinc-900/50 p-3">
+<img class="size-12 rounded-md object-cover" data-alt="A glass of milk on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbzBpYvXs1w757D28hujOIfDGPpoiCBCcT0Cnl4GGWsK5xLPTS3gfqks4MpNSKygCQU7-5ZDGCWOFgjzeTVz7puaCZF3ab1UuCPGvfdN3sxWDpY86EmLu-Mm9j2eskOKQdLxYx8r6OM6Q6Ftdtvao6O8qTv1RFaq_IyUPN8uVA8DUKEAXj4_iiPcUDu5eSXdkTImTi6OG_X_z0Tc5FpxN_Ccp9GD4zy3CpnNTfY1n5YG6aYdn0Xx-7HcT2YanaCdOlriXTbqU-imQ"/>
+<div class="flex-grow">
+<p class="text-zinc-900 dark:text-white text-sm font-medium">Süt</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs">1 bardak, 200ml</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs">K: 10g • P: 6g • Y: 7g</p>
+</div>
+<p class="text-zinc-900 dark:text-white text-sm font-medium">122 kcal</p>
+</div>
+<!-- Meal Item Card 3 -->
+<div class="flex items-center gap-4 rounded-lg bg-zinc-100 dark:bg-zinc-900/50 p-3">
+<img class="size-12 rounded-md object-cover" data-alt="A slice of whole wheat bread" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjXWSyhr1LPDIlMFfvXkcm0rxlUv81GpL8hDtK2UvtAI8bVT2hIHXyguFfJGJIVjAqvzFlTzb7ZipzSlNibnswj5tbTQn-Tnn93FQCK21tRnA3FfV0iQo5PZrZbU8g4tZ6NDCFKfweQ1qKkMSUlVbZOZn-baGC5ydKyxkkokeGNKbFzw8lUo4DOD08HXW3h3lMNW1zg6vD0uZYmcevAJEQzh1Q6V6TSKxMrdzeDjbz8h05VvtkszZfMZ97U0QSp7YD9x52qGTQFvk"/>
+<div class="flex-grow">
+<p class="text-zinc-900 dark:text-white text-sm font-medium">Tam Buğday Ekmeği</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs">2 dilim</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs">K: 22g • P: 5g • Y: 1g</p>
+</div>
+<p class="text-zinc-900 dark:text-white text-sm font-medium">109 kcal</p>
+</div>
+</div>
+</details>
+<!-- Lunch Section (Empty State) -->
+<details class="flex flex-col rounded-xl border border-zinc-200 dark:border-zinc-800 bg-background-light dark:bg-background-dark group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">lunch_dining</span>
+<div>
+<p class="text-zinc-900 dark:text-white text-base font-bold leading-tight">Öğle Yemeği</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-xs font-normal">Hedef: 600 kcal / <span class="text-green-500">0 kcal</span></p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex size-9 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+<span class="material-symbols-outlined text-zinc-900 dark:text-white group-open:rotate-180 transition-transform duration-200">expand_more</span>
+</div>
+</summary>
+<div class="flex flex-col items-center gap-4 px-4 pb-6 pt-2 text-center">
+<img class="h-24 w-24 opacity-50 dark:opacity-30" data-alt="Illustration of an empty plate with a fork and knife" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpEBU7FgQoUz_Qxj981f9lpqJeG7EmZz-ayQ0uPjsHqNBAh6e2zmxLrGs5DH2Jq56ThnO74eSegMM02ZVor27pI4AKxfXbhJ2RfoZlwyi_WVZKvYztXkvMuFTgIo_ha0tkTsl5dpZ8hoJN_Wx73N6fq9c-B4GR1iOKCcq6QYD1jheJrgMiqirqYIENw1n-whRu6NjzA_2QowUiiEseaR7EUMyQAI9-a56mo3dmakKYIY3uzzDDsys2qp-zqfA7E5CpiFR5y4aeSw0"/>
+<div class="flex flex-col gap-1">
+<p class="text-zinc-900 dark:text-white font-medium">Henüz bir şey yemedin.</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm">Öğün ekle</p>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-2">
+<button class="cursor-pointer rounded-full bg-primary/20 px-4 py-1.5 text-sm font-medium text-primary">Salata</button>
+<button class="cursor-pointer rounded-full bg-primary/20 px-4 py-1.5 text-sm font-medium text-primary">Tavuk</button>
+<button class="cursor-pointer rounded-full bg-primary/20 px-4 py-1.5 text-sm font-medium text-primary">Pirinç</button>
+</div>
+</div>
+</details>
+<!-- Dinner Section (Collapsed) -->
+<details class="flex flex-col rounded-xl border border-zinc-200 dark:border-zinc-800 bg-background-light dark:bg-background-dark group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">dinner_dining</span>
+<div>
+<p class="text-zinc-900 dark:text-white text-base font-bold leading-tight">Akşam Yemeği</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-xs font-normal">Hedef: 600 kcal / <span class="text-red-500">650 kcal</span></p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex size-9 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+<span class="material-symbols-outlined text-zinc-900 dark:text-white group-open:rotate-180 transition-transform duration-200">expand_more</span>
+</div>
+</summary>
+<p class="px-4 pb-4 text-zinc-500 dark:text-zinc-400">Akşam yemeği listenizi görmek için genişletin.</p>
+</details>
+<!-- Snacks Section (Collapsed) -->
+<details class="flex flex-col rounded-xl border border-zinc-200 dark:border-zinc-800 bg-background-light dark:bg-background-dark group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">bakery_dining</span>
+<div>
+<p class="text-zinc-900 dark:text-white text-base font-bold leading-tight">Atıştırmalıklar</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-xs font-normal">Hedef: 250 kcal / <span class="text-green-500">180 kcal</span></p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex size-9 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+<span class="material-symbols-outlined text-zinc-900 dark:text-white group-open:rotate-180 transition-transform duration-200">expand_more</span>
+</div>
+</summary>
+<p class="px-4 pb-4 text-zinc-500 dark:text-zinc-400">Atıştırmalık listenizi görmek için genişletin.</p>
+</details>
+</div>
+<div class="h-20"></div> <!-- Spacer for bottom content -->
+</div>
+</body></html>

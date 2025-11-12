@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fitness App Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#fa6c38",
+              "background-light": "#f8f6f5",
+              "background-dark": "#23150f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" data-alt="User profile picture of John" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZNwwoVCHHf5uGBMzYgXPCrZ6E38Ryc-Vh0yl-H1lLXfBk0xuY3NYTI-M6WtrjTiCyx5YHFFCM6kHJRiZrlo3Z8KrWf3_EGMUXiEVdv0Cpd6rcLvI1USnUFMw8bPmanscuBE4Iql4kze51xi_HJXtgPhNsoq2UgiLZRMtmDqigqHOLC0e2j6M7yqXlutb-uRwGbdbC16L290LEqbEwN9oaNOrM14qiJBJEvKVpe1VnLiWwsq9Tfm8k3ACMful2aEbafv2Kp_Cx5rA");'></div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Merhaba, John 👋</h2>
+</div>
+<div class="flex items-center justify-end">
+<button class="flex relative max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 w-12 bg-transparent text-slate-900 dark:text-white">
+<span class="material-symbols-outlined">notifications</span>
+<div class="absolute top-2 right-2.5 size-2.5 rounded-full bg-primary border-2 border-background-light dark:border-background-dark"></div>
+</button>
+</div>
+</header>
+<!-- Meta Text -->
+<p class="text-slate-500 dark:text-[#bba39b] text-sm font-normal leading-normal px-4">8 Kasım, Cumartesi</p>
+<!-- Quick Stats Section Header -->
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-6">Quick Stats</h3>
+<!-- Quick Stats Carousel -->
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden pl-4 pr-1">
+<div class="flex items-stretch gap-3">
+<!-- Calorie Card -->
+<div class="flex flex-col justify-between p-4 rounded-xl w-40 h-[120px] bg-gradient-to-br from-primary/80 to-primary/50 text-white">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined !text-lg text-white/90">local_fire_department</span>
+<p class="text-sm font-medium text-white/90">Bugünkü Kalori</p>
+</div>
+<div>
+<p class="text-2xl font-bold">1,250 <span class="text-base font-medium opacity-80">/ 2,400</span></p>
+<div class="w-full bg-white/20 rounded-full h-1.5 mt-2">
+<div class="bg-white rounded-full h-1.5" style="width: 52%"></div>
+</div>
+</div>
+</div>
+<!-- Water Card -->
+<div class="flex flex-col justify-between p-4 rounded-xl w-40 h-[120px] bg-gradient-to-br from-blue-500/80 to-blue-400/50 text-white">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined !text-lg text-white/90">water_drop</span>
+<p class="text-sm font-medium text-white/90">Su Tüketimi</p>
+</div>
+<div>
+<p class="text-2xl font-bold">1.5 <span class="text-base font-medium opacity-80">/ 2.5 L</span></p>
+<div class="flex gap-1.5 mt-2">
+<span class="material-symbols-outlined !text-xl text-white">glass_cup</span>
+<span class="material-symbols-outlined !text-xl text-white">glass_cup</span>
+<span class="material-symbols-outlined !text-xl text-white">glass_cup</span>
+<span class="material-symbols-outlined !text-xl text-white/30">glass_cup</span>
+<span class="material-symbols-outlined !text-xl text-white/30">glass_cup</span>
+</div>
+</div>
+</div>
+<!-- Active Day Card -->
+<div class="flex flex-col justify-between p-4 rounded-xl w-40 h-[120px] bg-gradient-to-br from-amber-500/80 to-amber-400/50 text-white">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined !text-lg text-white/90">bolt</span>
+<p class="text-sm font-medium text-white/90">Aktif Gün</p>
+</div>
+<div>
+<p class="text-2xl font-bold">12 Gün 🔥</p>
+<p class="text-xs font-normal opacity-80 mt-2">Harika gidiyorsun!</p>
+</div>
+</div>
+<!-- Weight Card -->
+<div class="flex flex-col justify-between p-4 rounded-xl w-40 h-[120px] bg-gradient-to-br from-emerald-500/80 to-emerald-400/50 text-white">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined !text-lg text-white/90">trending_down</span>
+<p class="text-sm font-medium text-white/90">Ağırlık</p>
+</div>
+<div>
+<p class="text-2xl font-bold">75.2 <span class="text-base font-medium opacity-80">kg</span></p>
+<p class="text-xs font-normal opacity-80 mt-2">Bu ay -1.8 kg</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Today's Workout Section Header -->
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-6">Bugünkü Antrenman</h3>
+<!-- Today's Workout Card -->
+<div class="px-4">
+<div class="bg-slate-100 dark:bg-zinc-800/50 rounded-xl p-4 flex flex-col gap-4">
+<div>
+<h4 class="text-slate-900 dark:text-white text-lg font-bold">Göğüs &amp; Triceps</h4>
+<div class="flex items-center gap-4 text-slate-500 dark:text-slate-400 mt-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined !text-base">timer</span>
+<p class="text-sm">60 dk</p>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined !text-base">local_fire_department</span>
+<p class="text-sm">Zor</p>
+</div>
+</div>
+</div>
+<div class="border-t border-b border-slate-200 dark:border-zinc-700 py-3 text-sm text-slate-600 dark:text-slate-300">
+<p>Bench Press - 4x10</p>
+<p>Incline Dumbbell Press - 3x12</p>
+<p>Tricep Dips - 3x15</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex-1 text-center bg-primary text-white font-bold py-3 px-4 rounded-lg">Antrenmana Başla</button>
+<a class="text-primary font-bold text-sm" href="#">Tümünü Gör</a>
+</div>
+</div>
+</div>
+<!-- Coach Messages Section Header -->
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-6">Koç Mesajları</h3>
+<!-- Coach Messages Card -->
+<div class="px-4">
+<div class="bg-slate-100 dark:bg-zinc-800/50 rounded-xl p-4 flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12 shrink-0" data-alt="Coach's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6vg8uX0UBCz8BtJ2xXHDIgcZrEd5yYVk8s2CYzrPxeVO6x5mB2QshL8qvomlAZk0l-9fPrw3jiL1nsgWvaAmRyLGBgya8viRzRp5Ehb3Ry2PMLDYk9OQPdoUohUHQ4KR6buozyb95RdCv0jVqeuOXd-L-4FHRHxO66dqSo6yI0uS-XD-jPoZBjA0TUXOrJbFLZKgwadf-u4-cfrX3fbdsK8vqcYMWDNSh_BzG-nXop5rU_4y1x4MCz1DgBHE3lNNvCsfZei_CtAc");'></div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-white font-semibold">Coach Sarah</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm truncate">Harika iş, bu hafta beslenmeni kontrol edelim!</p>
+</div>
+<div class="text-right shrink-0">
+<p class="text-xs text-slate-400 dark:text-slate-500">10:42</p>
+<div class="mt-1 ml-auto size-5 rounded-full bg-primary text-white flex items-center justify-center text-xs font-bold">1</div>
+</div>
+</div>
+</div>
+<!-- Leaderboard Section Header -->
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-6">Liderlik Tablosu</h3>
+<!-- Leaderboard Widget -->
+<div class="px-4">
+<div class="bg-slate-100 dark:bg-zinc-800/50 rounded-xl p-4 flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<span class="text-lg font-bold w-6 text-center text-amber-500">1.</span>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Profile picture of leaderboard user" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8SEsVSCWvXQXxX6TikS8AVRSa1K7vHm-Bb2O4EOOvW7Y3Aj0qaj7mYfm0FBPA3cA_oUmUldjJBlwmFljAeNJg_ezSI8bA1OLnF9Y051Ds-DE_Z1cLIBNTPRENcSHXyW89GFi25d5TVO1Kt35Lb9MyebCxga_dSobs7yrV4Fg6wxJAWFI9XQmCMaa2QMLfjvsgOElGBcMz4zjZpO-KwlsukSAaVb3dDmp7ME7ikUMatp-cZ9kSckUQGF7KFy3TFvsQbTJXdpjzkgU");'></div>
+<p class="flex-1 text-slate-900 dark:text-white font-medium">Michael</p>
+<p class="text-slate-500 dark:text-slate-400 font-semibold">4,520 Puan</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-lg font-bold w-6 text-center text-slate-400">2.</span>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Profile picture of leaderboard user" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDsSlfkTLfYBS3Jl_65Owd1VEI08rQMAa1F3epKKn3MpmtMd2E57NwOMRUmQeOYvbJqwKlyrHr3Vob0BakWpjRUS4XDMmQLwBKIqPHO31uvXO6-LAXR_RMpD5UxusXU13c4r-3vzl6lrvroBvzKufFLIt4_VlAuU4VNobqMBJIdxhsHqyBvi3HcAATM82fDCILA6ZoNXpvuUgdW9RisPKCG4rFdGLnntMRm3_ubXheMn_MhdSJkj2k886vSfBUpxVK1xOZzcU3TMm8");'></div>
+<p class="flex-1 text-slate-900 dark:text-white font-medium">Jessica</p>
+<p class="text-slate-500 dark:text-slate-400 font-semibold">4,310 Puan</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-lg font-bold w-6 text-center text-orange-700">3.</span>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Profile picture of leaderboard user" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC0bcfWMq47ydPa63AkMzScoDc1xBa2F-6DSn2hy5kmShA4e-RPpsQ3aOOzLJGPWqG1mtHfcqdLmVW7-jI7squjVxLYBUBXQTIKQaud8k8V2SdD2t4nz-mO_Of2gKUbXProAXDrj8zECFaSRl9HBGcClfurU1glVpT_ULP1vRzG6zYKrgZPn0filtAeqWaHenc0dSxRIfGwk-NBDRbRGoWnFQPgzPmA2w2hKh-KbUS-o5yMmAEkLBaxgmRbBVCnh9QeHB_cMTyGp94");'></div>
+<p class="flex-1 text-slate-900 dark:text-white font-medium">Emily</p>
+<p class="text-slate-500 dark:text-slate-400 font-semibold">4,150 Puan</p>
+</div>
+<div class="flex items-center gap-3 bg-primary/20 rounded-lg p-2 -m-2 mt-1">
+<span class="text-lg font-bold w-6 text-center text-primary">8.</span>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTkygrDmcQ3TtNsMoKUEACCevZyywOkf4W9fTdcgWr9cKAbjuKJ0vraUwpTcLBN9VYco5_kVgHkd1oFdy8W9lS_o8kFxXXPCOs_OpwUMmGoAdf57R92qN3U4EOhdITXziq2iWjQCooGwjyZHUjsiqDf65BY76o-0FvTJsvRL_wMLDqawwuMBMt4W4sSLiG2s3ivX8BUrdc1VBHy3lcBx8cfJmrYgqYzzQgd_XsyBZmstYF3vAu2TWwdpJGZXxH-viDT8NH9LQ-fOc");'></div>
+<p class="flex-1 text-slate-900 dark:text-white font-medium">Sen</p>
+<p class="text-primary font-semibold">3,680 Puan</p>
+</div>
+</div>
+</div>
+<!-- Suggested Content Section Header -->
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-6">Önerilen İçerik</h3>
+<!-- Suggested Content Carousel -->
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden pl-4 pr-1 pb-8">
+<div class="flex items-stretch gap-4">
+<div class="flex flex-col gap-2 rounded-lg w-60">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl flex flex-col justify-between p-2" data-alt="Man doing pushups in a gym" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCb0yTU-13cyv5C3zWtJXV_NKWhSkI2k7vAQNZxq21cJvMp6enYbPJlvOKT0asDndfaCQZMUaMN5Nh05GxbFG6s51VpZJGQuROiAAXMNTeoAywMIabc_SnhblP_ch-3_nfv5fA0GOk4wnse8QEx1nkJaMWrJ9NtGkO3Qa1C-3RUsc-X5GZVRAYIN1Bdp1HBNl5aW2WctvvwQLYlAkGpVP174lMuB2QFA5fJPYC1PLjhDNwWVB4gZ20GCigUEBx6oAjMCINetT0hlys");'>
+<div class="self-start bg-black/50 text-white text-xs font-semibold py-1 px-2 rounded-full">ANTRENMAN</div>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal">Maksimum Verim İçin Göğüs Günü</p>
+<p class="text-slate-500 dark:text-[#bba39b] text-sm font-normal leading-normal">12 dk okuma</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-lg w-60">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl flex flex-col justify-between p-2" data-alt="A healthy salad bowl with fresh ingredients" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBGJF6hnCRb1eSwwGB3KsoGbrIks3_XFiBIQm1_pF-h0M7waThaQynWutgQmlVeUuzhq9CBcHUPDZu-fke6As9Tro2mb8l4QgoZCg6FlqIKgLdvLiHjDo6Er4VdrSl495mBvs7tNZ0wMPdKpNEJkf-DnxxWe4OJLxcmvoNH1jIQsArJHg5qh0DZJYfU35qCG_AsdyJZMyR1Yj5YGBOwuJKHq8F4td-k9oWRvneo40_yogU5EapOly6Onk0x7F17iOFRa9vu7F1digk");'>
+<div class="self-start bg-black/50 text-white text-xs font-semibold py-1 px-2 rounded-full">BESLENME</div>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal">Kas Gelişimi İçin 5 Süper Gıda</p>
+<p class="text-slate-500 dark:text-[#bba39b] text-sm font-normal leading-normal">8 dk okuma</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-lg w-60">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl flex flex-col justify-between p-2" data-alt="A person meditating by a calm lake at sunrise" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCRTMY7wUMsHlg-RgLP3Et7t2CAgOnq1wFfOSILC5ODrStf_W8tVDKzAFMLXQMZXQWAmbJQL5lukvbOLjbLomcfNWDJJYjXIY1RRCtzU0KT1ATl-a5HkOO77SX1fTd_Oet-7UOkzbpCpFtUbxaLtPKnQzEatud2F_MHJpZ3gcC7d9evXXjo-7DqK8xAilBbBg2nSEJffwrNXlefRWI581InY4D0rC2ffIp5XJ-1sYYgiU8QsAPe873UW74-T9UYGz0pi6xfGRVr0WQ");'>
+<div class="self-start bg-black/50 text-white text-xs font-semibold py-1 px-2 rounded-full">ZİHİNSEL</div>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal">Toparlanma İçin Meditasyon Teknikleri</p>
+<p class="text-slate-500 dark:text-[#bba39b] text-sm font-normal leading-normal">15 dk video</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

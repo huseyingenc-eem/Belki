@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Yeni Diyet Ata</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4CAF50",
+              "background-light": "#F8F9FA",
+              "background-dark": "#121212",
+              "surface-dark": "#1e1e1e",
+              "text-light": "#212529",
+              "text-dark": "#E0E0E0",
+              "text-muted-light": "#6C757D",
+              "text-muted-dark": "#9E9E9E",
+              "border-light": "#DEE2E6",
+              "border-dark": "#424242",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        select.form-input {
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            background-size: 1.5em 1.5em;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="flex items-center bg-background-light dark:bg-surface-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-border-light dark:border-border-dark">
+<button class="text-text-light dark:text-text-dark flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Diyet Ata</h2>
+<div class="size-12 shrink-0"></div>
+</header>
+<main class="flex-1 p-4 pb-28">
+<div class="flex flex-col gap-6">
+<!-- Sporcu Seçimi -->
+<label class="flex flex-col w-full">
+<p class="text-base font-medium leading-normal pb-2">Sporcu Seçimi</p>
+<div class="flex items-center justify-between w-full rounded-lg border border-border-light dark:border-border-dark bg-white dark:bg-surface-dark h-14 p-4 text-base font-normal">
+<span class="text-text-muted-light dark:text-text-muted-dark">Sporcu seçmek için dokun</span>
+<span class="material-symbols-outlined text-text-muted-light dark:text-text-muted-dark">chevron_right</span>
+</div>
+</label>
+<!-- Diyet Planı Seçimi -->
+<label class="flex flex-col w-full">
+<p class="text-base font-medium leading-normal pb-2">Diyet Planı Seçimi</p>
+<div class="flex items-center justify-between w-full rounded-lg border border-border-light dark:border-border-dark bg-white dark:bg-surface-dark h-14 p-4 text-base font-normal">
+<span class="text-text-muted-light dark:text-text-muted-dark">Diyet planı ara veya seç</span>
+<span class="material-symbols-outlined text-text-muted-light dark:text-text-muted-dark">chevron_right</span>
+</div>
+</label>
+<!-- Başlangıç ve Bitiş Tarihi -->
+<div class="flex flex-col sm:flex-row gap-4">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-base font-medium leading-normal pb-2">Başlangıç Tarihi</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-white dark:bg-surface-dark h-14 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark p-4 text-base font-normal leading-normal" onblur="(this.type='text')" onfocus="(this.type='date')" placeholder="Tarih Seç" type="text" value=""/>
+</label>
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-base font-medium leading-normal pb-2">Bitiş Tarihi</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-white dark:bg-surface-dark h-14 placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark p-4 text-base font-normal leading-normal" onblur="(this.type='text')" onfocus="(this.type='date')" placeholder="Tarih Seç" type="text" value=""/>
+</label>
+</div>
+<!-- Tekrar Sıklığı -->
+<div>
+<h3 class="text-base font-medium leading-normal pb-2">Tekrar Sıklığı</h3>
+<div class="grid grid-cols-3 gap-2">
+<button class="px-3 py-3 rounded-lg text-sm font-semibold transition-colors bg-primary text-white">Tek Seferlik</button>
+<button class="px-3 py-3 rounded-lg text-sm font-semibold transition-colors bg-gray-200 dark:bg-surface-dark text-text-light dark:text-text-dark hover:bg-gray-300 dark:hover:bg-gray-700">Haftalık</button>
+<button class="px-3 py-3 rounded-lg text-sm font-semibold transition-colors bg-gray-200 dark:bg-surface-dark text-text-light dark:text-text-dark hover:bg-gray-300 dark:hover:bg-gray-700">Aylık</button>
+</div>
+</div>
+<!-- Sporcuya Notlar -->
+<label class="flex flex-col w-full">
+<p class="text-base font-medium leading-normal pb-2">Sporcuya Notlar <span class="text-text-muted-light dark:text-text-muted-dark">(İsteğe Bağlı)</span></p>
+<textarea class="form-textarea w-full min-h-[120px] resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-light dark:border-border-dark bg-white dark:bg-surface-dark placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark p-4 text-base font-normal leading-normal" placeholder="Motivasyon notları veya özel talimatlar ekleyin..."></textarea>
+</label>
+</div>
+</main>
+<!-- CTA Button -->
+<footer class="fixed bottom-0 left-0 right-0 p-4 bg-background-light dark:bg-background-dark/80 backdrop-blur-sm border-t border-border-light dark:border-border-dark">
+<button class="w-full bg-primary text-white font-bold h-14 rounded-lg text-lg flex items-center justify-center transition-opacity hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed">
+                Diyet Ata
+            </button>
+</footer>
+</div>
+</body></html>
